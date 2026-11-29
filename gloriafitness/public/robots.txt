@@ -28,4 +28,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://www.gloriafitness.at/sitemap.xml
+Sitemap: https://gloriafitness.at/sitemap.xml

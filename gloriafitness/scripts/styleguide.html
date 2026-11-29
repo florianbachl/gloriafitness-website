@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de-AT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Styleguide (intern) | Gloria Fitness</title><meta name="robots" content="noindex,nofollow">
+<!-- Internes Styleguide, NICHT deployen. Öffnen per Doppelklick (file://) oder: npx serve gloriafitness → /scripts/styleguide.html
+     Nutzt ../public/css/style.css und ../public/js/main.js. Header/Footer = gerenderter Stand der Startseite. -->
+<link rel="stylesheet" href="../public/css/style.css">
+<script>document.documentElement.className+=' js'</script>
+<style>.sg-label{font:600 .72rem/1.4 ui-monospace,monospace;color:#8a5a00;background:#fff6e0;display:inline-block;padding:2px 6px;margin:0 0 10px}</style>
+</head><body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-nav"><div class="container nav-inner">
+<a class="logo" href="#/" aria-label="Gloria Fitness – Startseite"><img src="../public/img/logo.png" width="497" height="78" alt="Gloria Fitness Logo"></a>
+<a class="btn nav-cta" href="#termin" data-pos="nav-mobile">Termin</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen"><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
+<nav class="menu-links" id="menu" aria-label="Hauptnavigation">
+<div class="nav-group"><button class="nav-sub-btn" type="button" aria-expanded="false" aria-controls="nav-training">Training</button>
+<ul class="nav-sub" id="nav-training">
+<li><a href="#/rueckenschmerzen-training-wien">Rückenschmerzen &amp; Haltung</a></li>
+<li><a href="#/krafttraining-fuer-frauen-wien">Krafttraining für Frauen</a></li>
+<li><a href="#/personal-training-einsteiger-wien">Einstieg ohne Erfahrung</a></li>
+</ul></div>
+<a href="#/#ueber-mich">Über mich</a>
+<a href="#/#studio">Standorte</a>
+<a class="btn" href="#termin" data-pos="nav">Kennenlerntermin</a></nav>
+</div></header>
+
+<main id="main">
+<div class="container page-head"><div class="prose">
+<span class="sg-label">C1 Nav-Untermenü · C2 .nav-cta (mobil) — siehe Header oben</span>
+<nav class="breadcrumb" aria-label="Brotkrumen"><a href="#">Gloria Fitness</a> <span aria-hidden="true">›</span> <a href="#">Ratgeber</a> <span aria-hidden="true">›</span> <span aria-current="page">Übungen unterer Rücken</span></nav>
+<span class="sg-label">E5 .breadcrumb mit aria-current</span>
+<span class="eyebrow">Eyebrow (E3 #1f6ea6)</span>
+<h1>Styleguide: neue Komponenten</h1>
+<p class="fine">Von <a href="#">Gloria Jeschko</a>, Sportwissenschafterin (MSc) · Veröffentlicht: <time datetime="2026-12-15">15. Dezember 2026</time> · Zuletzt aktualisiert: <time datetime="2026-12-15">15. Dezember 2026</time></p>
+<p class="lead">Lead-Absatz (.lead). Byline darüber = p.fine.</p>
+
+<span class="sg-label">E8 .answer mit Liste</span>
+<div class="answer"><p><strong>Auf einen Blick</strong></p><ul><li><b>Für wen:</b> Einsteiger:innen und Wiedereinsteiger:innen</li><li><b>Wo:</b> Trainer's Gym, Margaretenstraße 87, 1050 Wien</li><li><b>Preis:</b> 95 € pro 60 Minuten (Endpreise, keine USt, Kleinunternehmerin)</li></ul></div>
+
+<span class="sg-label">E6 aside.note role=note (1rem, ink) mit Liste</span>
+<aside class="note" role="note"><strong>Wann ärztlich abklären?</strong><ul><li>Starke oder neue Schmerzen</li><li>Taubheit oder Kribbeln in den Beinen</li><li>Schmerzen nach einem Unfall</li></ul></aside>
+
+<span class="sg-label">C3 nav.toc</span>
+<nav class="toc" aria-labelledby="toc-h"><p class="eyebrow" id="toc-h">Inhalt</p><ol><li><a href="#arzt">Wann solltest du zuerst zum Arzt?</a></li><li><a href="#uebungen">Die Übungen</a></li><li><a href="#faq">Häufige Fragen</a></li><li><a href="#quellen">Quellen</a></li></ol></nav>
+
+<span class="sg-label">E7 figure in .prose</span>
+<figure><picture><source type="image/avif" srcset="../public/img/studio-trainingsbereich-800.avif 800w" sizes="720px"><img src="../public/img/studio-trainingsbereich.jpg" width="1050" height="1400" loading="lazy" decoding="async" alt="Trainingsbereich im Trainer's Gym" style="max-height:360px;object-fit:cover;width:100%"></picture><figcaption>Bildunterschrift (.prose figcaption)</figcaption></figure>
+
+<h2 id="uebungen">C4 Übungsblock</h2>
+<span class="sg-label">C4 .exercise mit Start/Ende-Bildern</span>
+<article class="exercise" id="uebung-1" aria-labelledby="uebung-1-h">
+<div class="exercise-media">
+<figure><img src="../public/img/studio-eingang-480.webp" width="480" height="640" loading="lazy" decoding="async" alt="Platzhalter Startposition"><figcaption>Start</figcaption></figure>
+<figure><img src="../public/img/studio-trainingsbereich-480.webp" width="480" height="640" loading="lazy" decoding="async" alt="Platzhalter Endposition"><figcaption>Ende</figcaption></figure>
+</div>
+<span class="num">ÜBUNG 01</span><h3 id="uebung-1-h">Glute Bridge</h3><p class="exercise-meta">3 × 10–12 Wiederholungen · Einsteiger</p>
+<ol><li>Rückenlage, Füße hüftbreit aufstellen.</li><li>Gesäß anspannen und Becken heben.</li><li>Kurz halten, langsam absenken.</li></ol>
+<p><b>Ziel:</b> Gesäß, hintere Oberschenkel</p><p><b>Darauf achten:</b> Kein Hohlkreuz oben.</p><p><b>Leichter / schwerer:</b> Kleinere Bewegung / einbeinig.</p>
+</article>
+<span class="sg-label">C4 .exercise-media.single (ein Bild)</span>
+<article class="exercise" aria-labelledby="uebung-2-h"><div class="exercise-media single"><figure><img src="../public/img/gloria-portrait-480.webp" width="480" height="640" loading="lazy" decoding="async" alt="Platzhalter Haltung"><figcaption>Position</figcaption></figure></div>
+<span class="num">ÜBUNG 02</span><h3 id="uebung-2-h">Einbeinstand</h3><p class="exercise-meta">3 × 30 Sekunden pro Seite</p><ol><li>Aufrecht stehen, ein Bein anheben.</li></ol></article>
+<span class="sg-label">C4 Fallback ohne Foto (Launch-Regel: .exercise-media komplett weglassen)</span>
+<article class="exercise" aria-labelledby="uebung-3-h"><!-- IMG EX-03-A/B pending -->
+<span class="num">ÜBUNG 03</span><h3 id="uebung-3-h">Rudern am Kabel</h3><p class="exercise-meta">3 × 12 · Einsteiger</p><ol><li>Aufrecht sitzen, Griff fassen.</li><li>Schulterblätter zusammenziehen.</li></ol></article>
+
+<span class="sg-label">E4 .prose-table mit caption, th scope, tr.own, tabindex</span>
+<table class="prose-table" tabindex="0"><caption>Rechenbeispiel, kein Abo</caption><thead><tr><th scope="col">Häufigkeit</th><th scope="col">10er-Block</th><th scope="col">Einzeltermine</th></tr></thead><tbody><tr><td>1 × pro Woche</td><td>340 €</td><td>380 €</td></tr><tr class="own"><td>2 × pro Woche (tr.own)</td><td>680 €</td><td>760 €</td></tr></tbody></table>
+
+<span class="sg-label">C5 aside.author</span>
+<aside class="author" aria-labelledby="author-h"><img src="../public/img/gloria-portrait-480.webp" width="480" height="640" loading="lazy" decoding="async" alt="">
+<div><p class="eyebrow">Über die Autorin</p><p class="author-name" id="author-h">Gloria Jeschko</p><p class="author-role">Sportwissenschafterin (MSc, Universität Wien) und Personal Trainerin in Wien</p><p>Bio, 25–40 Wörter.</p><a class="textlink" href="#">Mehr über Gloria</a></div></aside>
+
+<span class="sg-label">.intro-call (Artikel-CTA)</span>
+<div class="intro-call"><div><strong>Lieber begleitet trainieren?</strong><p>Kurztext.</p></div><a class="btn" href="#termin" data-pos="article-end">Kennenlerntermin vereinbaren</a></div>
+</div></div>
+
+<section class="section tint"><div class="container">
+<span class="sg-label">E1 .card mit .card-media in .grid.three</span>
+<div class="grid three">
+<article class="card"><img class="card-media" src="../public/img/studio-eingang-480.webp" width="480" height="640" loading="lazy" decoding="async" alt="Platzhalter"><h3>Übungsvorschau</h3><p>Ein Satz.</p></article>
+<article class="card"><img class="card-media" src="../public/img/studio-trainingsbereich-480.webp" width="480" height="640" loading="lazy" decoding="async" alt="Platzhalter"><h3>Übungsvorschau</h3><p>Ein Satz.</p></article>
+<article class="card"><span class="num">03 · KENNENLERNEN</span><h3>Kennenlerngespräch</h3><p class="price">0 €<small>ca. 15 Minuten · telefonisch</small></p></article>
+</div>
+<p class="fine">Alle Preise sind Endpreise. Als Kleinunternehmerin gemäß § 6 Abs. 1 Z 27 UStG wird keine Umsatzsteuer verrechnet.</p>
+</div></section>
+</main>
+<span class="sg-label" style="margin:20px">E2 Footer 4 Spalten (W1: Spalte 3 = Standorte; W2: Ratgeber, automatisch sobald /ratgeber existiert)</span>
+<footer class="footer"><div class="container footer-inner">
+<div><a class="logo" href="#/" aria-label="Gloria Fitness – Startseite"><img src="../public/img/logo.png" width="497" height="78" alt="Gloria Fitness Logo"></a>
+<address class="footer-nap"><strong>Gloria Fitness</strong> · Gloria Jeschko, Sportwissenschafterin (MSc)<br>
+Trainer's Gym, Margaretenstraße 87, 1050 Wien<br>
+Training nach Terminvereinbarung, innerhalb der Studio-Öffnungszeiten täglich 06:00–22:00<br>
+<a href="tel:+436802188909">+43 680 2188909</a> · <a href="mailto:getfit@gloriafitness.at">getfit@gloriafitness.at</a><br>
+1:1 auch im FITINN, Westfield Shopping City Süd, Vösendorf (eigene FITINN-Mitgliedschaft oder Tagespass nötig, nicht im Preis enthalten)</address>
+<p class="fine">Stand: November 2026</p></div>
+<div><h2>Training</h2><ul>
+<li><a href="#/rueckenschmerzen-training-wien">Training bei Rückenschmerzen</a></li>
+<li><a href="#/krafttraining-fuer-frauen-wien">Krafttraining für Frauen</a></li>
+<li><a href="#/personal-training-einsteiger-wien">Personal Training für Einsteiger</a></li>
+</ul></div>
+<div><h2>Standorte</h2><ul><li><a href="#/#studio">Trainer's Gym Margareten</a></li>
+<li>FITINN SCS Vösendorf</li></ul></div>
+<div><h2>Kontakt</h2><ul><li><a href="#termin" data-pos="footer">Kennenlerntermin</a></li><li><a href="#/#faq">Häufige Fragen</a></li><li><a href="#/impressum">Impressum</a></li><li><a href="#/datenschutz">Datenschutz</a></li><li><a href="#" id="consent-open">Datenschutz-Einstellungen</a></li></ul></div>
+</div></footer>
+
+<div class="consent" id="consent" hidden></div>
+<script src="../public/js/main.js" defer></script>
+</body></html>
