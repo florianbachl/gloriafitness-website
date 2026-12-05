@@ -3,20 +3,15 @@
 | Field | Value |
 |---|---|
 | Slug | `personal-training-scs` (new) · Wave 2 · D28 lifted the D17 gate, and D33 names FITINN |
-| Version | v1 |
-| Status | draft |
-| Date | 2026-11-29 |
+| Version | v2 |
+| Status | final-candidate (SEO + legal round 1 merged; open [VERIFY] items remain) |
+| Date | 2026-11-30 |
 | Primary keyword | personal trainer mödling + personal training scs / vösendorf |
 | Secondary | personal trainer vösendorf, personal trainer wien süd / liesing, krafttraining mödling, personal trainer niederösterreich. Never „fitinn personal training“ as a target |
 | Template / spec | T4 · `specs/personal-training-scs.md` |
 
 **Open placeholders**
-- `[VERIFY: Treffpunkt im FITINN (z. B. Empfang)]`: S3
-- `[VERIFY: Auto/Parken in der SCS]`: S3 (resolve or delete before deploy)
-- `[VERIFY: Öffis Trainer's Gym]`: comparison table (same as Home)
-- `[VERIFY: Wechsel zwischen Standorten möglich, auch innerhalb eines 10er-Blocks?]`: FAQ F2 (owner)
-- `[PLACEHOLDER: Google-Maps-Link „FITINN Shopping City Süd Vösendorf“]`
-- `[PLACEHOLDER: voller Name der Akademie (PFA)]` (only if quals are shown)
+See „Open [VERIFY] items“ at the end of the deck (4 left; Treffpunkt, Parken and the Maps placeholder are resolved or deleted in v2).
 
 ---
 
@@ -24,10 +19,10 @@
 
 | Slot | Copy | Length |
 |---|---|---|
-| `<title>` | Personal Training SCS Vösendorf im FITINN \| Gloria Fitness | 58 |
-| meta description | 1:1 Personal Training im FITINN in der Shopping City Süd (Vösendorf), nah an Mödling und Wien-Süd. Gleiche Preise wie in Wien, FITINN-Eintritt extra. | 151 |
+| `<title>` | Personal Trainer Mödling & SCS Vösendorf \| Gloria Fitness | 58 |
+| meta description | Selbstständige Personal Trainerin Gloria Jeschko: 1:1 Training im FITINN in der Shopping City Süd (Vösendorf), nah an Mödling. Gleiche Preise wie in Wien, FITINN-Eintritt extra. | 177 [over 160, trim; trim „Gleiche Preise wie in Wien,“ if >160] |
 | og:title | Personal Training bei der SCS in Vösendorf: 1:1 im FITINN | 57 |
-| og:description | = meta description | 151 |
+| og:description | = meta description | |
 | og:image | default `og-image.png` (no FITINN imagery) | |
 
 ---
@@ -48,7 +43,7 @@
 ## S2 · Auf einen Blick → note A → independence note (`.prose`, paper)
 
 **`.answer` „Auf einen Blick“**
-- **Für wen:** alle aus Vösendorf, Mödling, Wiener Neudorf, Brunn am Gebirge, Perchtoldsdorf und Wien-Liesing (1230)
+- **Für wen:** Menschen aus dem Süden von Wien und dem Bezirk Mödling
 - **Wo:** FITINN, Westfield Shopping City Süd (Level 1), 2334 Vösendorf
 - **Preis:** 95 € pro 60 Minuten, 10er-Block 850 € (85 € pro Termin), zzgl. eigener FITINN-Mitgliedschaft oder Tagespass. Endpreise, keine USt (Kleinunternehmerin)
 - **Termine:** individuell vereinbart, keine fixen Tage
@@ -65,12 +60,11 @@
 
 **H2:** Wo genau findet das Training statt?
 
-**Antwort (answer-first):** Das Training mit Gloria Jeschko findet im FITINN in der Westfield Shopping City Süd statt, auf Level 1, 2334 Vösendorf. Mit den Öffis erreichst du die SCS mit der Badner Bahn, Haltestelle Vösendorf SCS. Wir treffen uns zum vereinbarten Termin [VERIFY: Treffpunkt im FITINN]. Für den Zutritt brauchst du deine eigene FITINN-Mitgliedschaft oder einen Tagespass.
+**Antwort (answer-first):** Das Training mit Gloria Jeschko findet im FITINN in der Westfield Shopping City Süd statt, auf Level 1, 2334 Vösendorf. Mit den Öffis erreichst du die SCS mit der Badner Bahn, Haltestelle Vösendorf SCS. Für den Zutritt brauchst du deine eigene FITINN-Mitgliedschaft oder einen Tagespass.
 
 - **`.address` (location line, not a NAP):** FITINN · Westfield Shopping City Süd, Level 1 · 2334 Vösendorf
 - **Öffis:** Badner Bahn, Haltestelle Vösendorf SCS.
-- **Auto:** [VERIFY: Parken in der SCS – resolve or delete]
-- **Link** (`directions_click` → [PLACEHOLDER: Google-Maps-Link]): Route in Google Maps öffnen
+- **Link** (`directions_click` → `https://www.google.com/maps/search/?api=1&query=Westfield+Shopping+City+S%C3%BCd+V%C3%B6sendorf`, the mall, no FITINN pin): Route in Google Maps öffnen
 - **IMG-SCS-02** static map, alt: Kartenausschnitt: Westfield Shopping City Süd, 2334 Vösendorf · caption: © OpenStreetMap-Mitwirkende
 
 ---
@@ -89,7 +83,7 @@
 
 **H2:** Margareten oder SCS?
 
-**Antwort (answer-first):** An beiden Standorten bekommst du dasselbe 1:1 Training mit Gloria Jeschko zu denselben Preisen. Der Unterschied: Im Trainer's Gym in 1050 Wien ist der Studio-Eintritt im Preis enthalten. Im FITINN in der SCS brauchst du eine eigene FITINN-Mitgliedschaft oder einen Tagespass. Wähle einfach den Ort, der besser zu deinem Alltag passt.
+**Antwort (answer-first):** An beiden Standorten bekommst du 1:1 Training mit Gloria Jeschko zu denselben Preisen. Der Unterschied: Im Trainer's Gym in 1050 Wien ist der Studio-Eintritt im Preis enthalten. Im FITINN in der SCS brauchst du eine eigene FITINN-Mitgliedschaft oder einen Tagespass. Wähle einfach den Ort, der besser zu deinem Alltag passt.
 
 **Table** · caption: Trainer's Gym oder FITINN SCS: die Unterschiede
 
@@ -102,7 +96,7 @@
 
 **H2:** Für wen ist der Standort praktisch?
 
-**Antwort (answer-first):** Der Standort in der SCS ist praktisch, wenn du im Süden von Wien oder im Bezirk Mödling wohnst oder arbeitest, etwa in Vösendorf, Mödling, Wiener Neudorf, Brunn am Gebirge, Perchtoldsdorf oder Wien-Liesing (1230). Wer ohnehin in der Shopping City Süd arbeitet oder einkauft, kann das Training gut mit dem Alltag verbinden.
+**Antwort (answer-first):** Der Standort in der SCS ist praktisch, wenn du eine Personal Trainerin in der Nähe von Mödling oder im Süden von Wien suchst, etwa in Vösendorf, Mödling, Wiener Neudorf, Brunn am Gebirge, Perchtoldsdorf oder Wien-Liesing (1230). Wer ohnehin in der Shopping City Süd arbeitet oder einkauft, kann das Training gut mit dem Alltag verbinden.
 
 ---
 
@@ -131,7 +125,7 @@
 **H2:** Gleiche Schwerpunkte wie in Margareten?
 
 **Antwort (answer-first):** Ja. Im FITINN in der SCS trainierst du mit Gloria Jeschko zu denselben Schwerpunkten wie in Margareten: Rückentraining, Krafttraining für Frauen, Krafttraining in den Wechseljahren und ab 50 sowie der Einstieg ohne Vorerfahrung. Übungen und Plan richten sich nach dir. Welche Geräte wir nutzen, besprechen wir im Kennenlerngespräch.
-- C links: „Rückentraining“ → `/rueckenschmerzen-training-wien` · „Krafttraining für Frauen“ → `/krafttraining-fuer-frauen-wien` · „Krafttraining ab 50“ → `/krafttraining-50plus-wien`
+- C links: „Rückentraining“ → `/rueckenschmerzen-training-wien` · „Krafttraining für Frauen“ → `/krafttraining-fuer-frauen-wien` · „Krafttraining ab 50“ → `/krafttraining-50plus-wien` · „Krafttraining in den Wechseljahren“ → `/krafttraining-wechseljahre-osteoporose-wien` · „Personal Training für Anfänger:innen“ (for „Einstieg ohne Vorerfahrung“) → `/personal-training-einsteiger-wien`
 
 ---
 
@@ -142,10 +136,10 @@
 - **H2:** Häufige Fragen zum Training bei der SCS
 
 **F1 · Brauche ich eine FITINN-Mitgliedschaft?**
-**Antwort:** Ja. Für das Training im FITINN brauchst du eine eigene FITINN-Mitgliedschaft oder einen Tagespass. Diese Kosten sind nicht in meinem Preis enthalten und werden direkt mit FITINN abgerechnet. Aktuelle Preise findest du direkt bei FITINN. Im Trainer's Gym in 1050 Wien ist der Studio-Eintritt dagegen im Preis enthalten.
+**Antwort:** Ja. Für das Training im FITINN brauchst du eine eigene FITINN-Mitgliedschaft oder einen Tagespass. Diese Kosten sind nicht in meinem Preis enthalten und werden direkt mit FITINN abgerechnet. Im Trainer's Gym in 1050 Wien ist der Studio-Eintritt dagegen im Preis enthalten.
 
-**F2 · Kann ich zwischen SCS und Margareten wechseln?** [VERIFY: owner]
-**Antwort:** Ja, nach Absprache kannst du zwischen dem FITINN in der SCS und dem Trainer's Gym in 1050 Wien wechseln. Die Preise sind an beiden Orten gleich, und dein 10er-Block gilt für beide Standorte. Beachte: Für Termine im FITINN brauchst du eine eigene FITINN-Mitgliedschaft oder einen Tagespass, der nicht im Preis enthalten ist.
+**F2 · Kann ich zwischen SCS und Margareten wechseln?** [VERIFY: owner, Wechsel nach Absprache und 10er-Block-Regel]
+**Antwort:** Ja, nach Absprache kannst du zwischen dem FITINN in der SCS und dem Trainer's Gym in 1050 Wien wechseln. Die Preise sind an beiden Orten gleich. Wie das bei einem 10er-Block funktioniert, besprechen wir im Kennenlerngespräch. Beachte: Für Termine im FITINN brauchst du eine eigene FITINN-Mitgliedschaft oder einen Tagespass, der nicht im Preis enthalten ist.
 
 **F3 · Wie buche ich einen Termin in der SCS?**
 **Antwort:** Am einfachsten über das kostenlose Kennenlerngespräch: Wähle im Kalender auf dieser Seite einen Termin oder ruf Gloria Jeschko an unter +43 680 2188909. Im Gespräch klären wir dein Ziel und vereinbaren den ersten Termin in der SCS individuell. Fixe Trainingstage gibt es nicht. Denk an deine FITINN-Mitgliedschaft oder einen Tagespass.
@@ -155,6 +149,7 @@
 ## S9 · „Mehr zum Thema“ (paper)
 
 - **Preise & Pakete** → KOS · **Rückentraining in Wien** → RUE · **Krafttraining ab 50** → 50P
+- `.fine` (visible, = `dateModified`): Stand: November 2026
 
 ---
 
@@ -183,3 +178,40 @@
 **Unsure, please check first**
 - F2 depends on an owner fact (can a 10er-Block be used at both locations?). Until confirmed it stays [VERIFY]. If the answer is no, rewrite.
 - S5 „Wer ohnehin in der Shopping City Süd arbeitet oder einkauft …“: harmless, but it names the mall in a lifestyle context. Cut it if legal sees any brand-hook risk.
+
+---
+
+## Changelog v1→v2
+
+**Applied**
+- SEO R1 (must) + Legal F2 answer: F2 no longer states „dein 10er-Block gilt für beide Standorte“. New wording: „Wie das bei einem 10er-Block funktioniert, besprechen wir im Kennenlerngespräch.“ (56 words). [VERIFY: owner] stays.
+- SEO R2 + Legal N-3 (must): Treffpunkt sentence deleted (S3 answer now about 44 words); Auto/Parken line deleted; Maps placeholder replaced by the plain Google Maps search URL for the mall (no FITINN pin).
+- SEO R3 (must): „Für wen“ in Auf einen Blick shortened to „Menschen aus dem Süden von Wien und dem Bezirk Mödling“; the district list now appears only once (S5).
+- SEO R4: Title is now „Personal Trainer Mödling & SCS Vösendorf | Gloria Fitness“ (58). Also supports Legal N-1 (title no longer reads like FITINN's own PT product). FITINN stays in H1, og:title and body (D33). og:title unchanged.
+- SEO R9 vs Legal N-1: **legal wins (D38)**. Meta uses legal's text with „Selbstständige Personal Trainerin Gloria Jeschko“ in front (independence in the SERP). It is 177 characters, over the usual 160: dev/coordinator to trim, for example drop „Gleiche Preise wie in Wien,“. og:description = meta.
+- Legal N-2: S5 comparison answer says „1:1 Training“ instead of „dasselbe 1:1 Training“ (no equipment or setting claim).
+- SEO R5: S5 „Für wen“ answer opens with „eine Personal Trainerin in der Nähe von Mödling oder im Süden von Wien suchst“ (about 54 words). Legal confirmed the „arbeitet oder einkauft“ sentence is fine, so it stays.
+- SEO R6: S7 links added for Wechseljahre and Einsteiger:innen.
+- SEO R7: visible „Stand: November 2026“ added to S9 (the current month; set dateModified and sitemap lastmod to match, and change the text if it ships later).
+- SEO R8: „Aktuelle Preise findest du direkt bei FITINN“ removed from F1; it appears once, in S6 (D37, plain text, no link).
+- SEO R10 (dev, schema): Place name „FITINN Westfield Shopping City Süd“, address Vösendorf / 2334 / AT, no streetAddress until the owner supplies it, no openingHours, telephone, url, logo, brand or sameAs to FITINN or Westfield (also Legal N-5).
+- Legal N-4: kept both cost notes in S6 (above and below the cards). If the layout gets heavy, drop the note above the cards and keep the one below.
+
+**Not changed**
+- Independence statement, FITINN note on every price, D36 footnote, notes A and E, FITINN in H1 (D33).
+- „Öffis Trainer's Gym“ in the S5 table stays [VERIFY], same as Home.
+
+**For others**
+- Kosten deck: SEO asks to cut Kosten F4 (FITINN price question) to one sentence plus a link here. Not done here (other deck).
+- Human lawyer (legal §8): D33 residual risk (FITINN in H1 without written permission) and whether FITINN counts as Gloria's Geschäftsräume for in-person 10er sales (D36/D39). If in doubt, sell the block only at the Trainer's Gym.
+- SEO review is complete (all R1–R10); the review note said „check“, nothing in it was cut off.
+
+---
+
+## Open [VERIFY] items
+
+1. [VERIFY: owner, Wechsel zwischen SCS und Trainer's Gym nach Absprache möglich, und gilt ein 10er-Block an beiden Standorten?]: F2. If confirmed, restore „dein 10er-Block gilt für beide Standorte“ and add the same rule to the purchase confirmation / Vertragsbedingungen.
+2. [VERIFY: Öffis Trainer's Gym]: S5 table, same as Home.
+3. [VERIFY: Gloria's informal OK to name FITINN (T5)]: needed for D33; also covers the human-lawyer points above.
+4. [VERIFY: owner, streetAddress for the Place schema]: optional; leave it out until confirmed.
+5. [VERIFY: sell the 10er-Block at FITINN?]: D36/D39 depends on this (lawyer); until then the card footnote stays as written.

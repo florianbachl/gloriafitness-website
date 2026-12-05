@@ -3,8 +3,8 @@
 | Field | Value |
 |---|---|
 | Slug | `ratgeber/uebungen-unterer-ruecken` · Wave 2 · YMYL medium |
-| Version | v1 |
-| Status | draft |
+| Version | v2 |
+| Status | final-candidate (open `[VERIFY]` items below) |
 | Date | 2026-11-29 |
 | Primary keyword | übungen unterer rücken |
 | Secondary | untere rückenschmerzen übungen, rücken übungen, unterer rücken training, rückenstrecker übungen, rückenschmerzen übungen, kreuzschmerzen übungen, turnübungen rückenschmerzen |
@@ -13,8 +13,10 @@
 
 **Open placeholders**
 - `[PLACEHOLDER: TT. Monat JJJJ]` Veröffentlicht / Zuletzt aktualisiert (Stand), = schema `datePublished` / `dateModified`
-- `[QUELLE: …]` × 5 (inline + Quellen)
-- `[VERIFY: Gloria – Sätze × Wiederholungen]`: exercise doses (standard starter doses, Gloria to confirm)
+- `[VERIFY: Gloria – Sätze × Wiederholungen]`: exercise doses
+- `[VERIFY: Gloria – Satz „In meinen Trainings …“]` (S7)
+- `[VERIFY: Österreichische Leitlinie unspezifischer Kreuzschmerz 2018, Empf. 5-2-1]`: not cited, third source
+- Full list at the end of the deck (section „Offene [VERIFY]-Punkte“)
 
 ---
 
@@ -38,7 +40,7 @@
 - **Lead (≈ 50 words, entity anchor):** Von Gloria Jeschko, Sportwissenschafterin (MSc) und Personal Trainerin in Wien. Diese 7 Übungen für den unteren Rücken kräftigen Rumpf, Gesäß und Rückenstrecker. Du brauchst nur eine Matte und, für eine Übung, eine Kettlebell oder Kurzhantel. Dazu bekommst du einen Wochenplan und klare Hinweise, wann du zuerst ärztlich abklären solltest.
 
 ## S2 · „Kurz gesagt“ (`.answer`)
-Bei unspezifischen Kreuzschmerzen empfehlen Leitlinien in der Regel, aktiv zu bleiben [QUELLE: NVL Kreuzschmerz]. Übungen wie Beckenheben, Vierfüßlerstand diagonal, Dead Bug und Seitstütz kräftigen Rumpf und Gesäß und können ergänzend helfen, Alltagsbelastungen besser zu tragen. Übe zwei- bis dreimal pro Woche, langsam und im schmerzfreien Bereich. Bei Warnzeichen geht die ärztliche Abklärung vor.
+Bei unspezifischen Kreuzschmerzen wird empfohlen, aktiv und in Bewegung zu bleiben [Q1]. Übungen wie Beckenheben, Vierfüßlerstand diagonal, Dead Bug und Seitstütz kräftigen Rumpf und Gesäß und können ergänzend helfen, Alltagsbelastungen besser zu tragen. Übe zwei- bis dreimal pro Woche, langsam und im schmerzfreien Bereich. Bei Warnzeichen geht die ärztliche Abklärung vor.
 
 ## S3 · Note A (`.note`, verbatim)
 **Wichtig:** Ich bin Sportwissenschafterin und Trainerin, keine Ärztin und keine Physiotherapeutin. Mein Training ersetzt keine Diagnose und keine Behandlung. Bei akuten, starken oder unklaren Beschwerden lass dich bitte zuerst ärztlich abklären.
@@ -63,12 +65,14 @@ Bei unspezifischen Kreuzschmerzen empfehlen Leitlinien in der Regel, aktiv zu bl
 
 (Answered only with box C, legal §3.1.)
 
+**Intro sentence before the box (legal N-2):** Training ist nicht immer der richtige erste Schritt. Bei diesen Warnzeichen geht die ärztliche Abklärung vor, bei manchen sofort.
+
 **`.note` box C (verbatim):**
 > **Bitte nicht trainieren, sondern sofort den Notruf 144 wählen oder in die Notaufnahme gehen, wenn** zu Rückenschmerzen eines davon dazukommt: Taubheit im Genital- oder Gesäßbereich, neue Probleme beim Wasserlassen oder Stuhlgang, rasch zunehmende Schwäche oder Lähmung in einem Bein.
 > **Rasch ärztlich abklären** (Hausärzt:in oder Gesundheitsnummer **1450**), wenn die Schmerzen nach einem Sturz oder Unfall begonnen haben, ins Bein ausstrahlen und mit Kribbeln oder Taubheit einhergehen, nachts oder in Ruhe stark sind, mit Fieber oder ungewolltem Gewichtsverlust auftreten, du eine Krebserkrankung oder Osteoporose hast oder die Schmerzen trotz Schonung über Wochen nicht besser werden.
 > *Diese Liste ist nicht vollständig und ersetzt keine ärztliche Einschätzung.*
 
-Source line under the box: Mehr Informationen: [QUELLE: gesundheit.gv.at – Rückenschmerzen]
+Source line under the box (further reading only, not proof of the list): Mehr Informationen: [gesundheit.gv.at: Rückenschmerzen – Kreuzschmerzen](https://www.gesundheit.gv.at/krankheiten/koerper/schmerzen/rueckenschmerzen) [Q1]
 
 ---
 
@@ -76,16 +80,16 @@ Source line under the box: Mehr Informationen: [QUELLE: gesundheit.gv.at – Rü
 
 **H2:** Was hilft bei Kreuzschmerzen?
 
-**Antwort (answer-first):** Bei unspezifischen Kreuzschmerzen empfehlen Leitlinien in der Regel, aktiv zu bleiben: im Alltag weiter bewegen, kurze Spaziergänge, Training in kleinen Schritten [QUELLE: NVL Kreuzschmerz]. Gezielte Kräftigung für Rumpf, Gesäß und Rücken kann ergänzend helfen, Belastungen besser zu tragen. Bei starken, ausstrahlenden oder unklaren Schmerzen lass dich bitte zuerst ärztlich abklären.
+**Antwort (answer-first):** Bei unspezifischen Kreuzschmerzen wird empfohlen, aktiv und in Bewegung zu bleiben, zum Beispiel mit leichter Aktivität wie Spaziergängen [Q1]. Gezielte Kräftigung für Rumpf, Gesäß und Rücken kann ergänzend helfen, Belastungen besser zu tragen. Bei starken, ausstrahlenden oder unklaren Schmerzen lass dich bitte zuerst ärztlich abklären.
 
-„Unspezifisch“ heißt: Eine Ärztin oder ein Arzt hat keine bestimmte Ursache wie einen Bandscheibenvorfall oder eine Entzündung gefunden. Für diese Kreuzschmerzen gilt Bewegung als wichtiger Baustein [QUELLE: NVL]. Eine kräftigere Rumpf- und Rückenmuskulatur kann die Wirbelsäule im Alltag unterstützen. In meinen Trainings fangen wir deshalb nicht mit Schonung an, sondern mit einfachen Übungen, die sich gut anfühlen, und steigern dann langsam.
+„Unspezifisch“ heißt: Eine Ärztin oder ein Arzt hat keine bestimmte Ursache wie einen Bandscheibenvorfall oder eine Entzündung gefunden [Q1]. Gemeint ist meist die Lendenwirbelsäule (LWS), also der untere Rücken. Rückenstrecker, Gesäß- und Bauchmuskeln stabilisieren sie, und auch die Hüftbeuger an der Vorderseite der Hüfte spielen für die Beckenstellung eine Rolle. Eine kräftigere Rumpf- und Rückenmuskulatur kann die Wirbelsäule im Alltag unterstützen. [VERIFY: Gloria bestätigt] In meinen Trainings fangen wir deshalb nicht mit Schonung an, sondern mit einfachen Übungen, die sich gut anfühlen, und steigern dann langsam.
 - C link (after box C, legal §3.3 / IA §6.4): Wenn du die Übungen lieber mit Anleitung lernen willst: „Rückentraining in Wien“ → `/rueckenschmerzen-training-wien`
 
 **H2:** Was darf man bei Rückenschmerzen nicht machen?
 
-**Antwort (answer-first):** Bei unspezifischen Rückenschmerzen solltest du vor allem nicht lange liegen bleiben oder dich ganz schonen. Bettruhe wird nicht empfohlen, weil sie die Beschwerden eher verlängern kann [QUELLE: NVL Kreuzschmerz]. Zieh Übungen außerdem nicht gegen starke Schmerzen durch. Übe im schmerzfreien Bereich. Was bei einer Diagnose wie einem Bandscheibenvorfall gilt, klärst du ärztlich.
+**Antwort (answer-first):** Bei unspezifischen Rückenschmerzen solltest du vor allem nicht lange liegen bleiben oder dich ganz schonen. Bettruhe und langes Sitzen sollten vermieden werden [Q1]. Zieh Übungen außerdem nicht gegen starke Schmerzen durch. Übe im schmerzfreien Bereich. Was bei einer Diagnose wie einem Bandscheibenvorfall gilt, klärst du ärztlich.
 
-Viele bewegen sich bei Kreuzschmerzen aus Angst vor Schaden weniger und halten den Rücken steif. Diese Schonhaltung ist verständlich, macht den Alltag auf Dauer aber oft mühsamer. Besser: Bewegung dosieren statt vermeiden. Kurze, häufige Bewegungspausen helfen eher als ein langes Training am Wochenende. Zu Schmerzmitteln, Medikamenten und Nahrungsergänzung beraten dich Ärzt:in oder Apotheke. Ich gebe dazu keine Empfehlungen.
+Viele bewegen sich bei Kreuzschmerzen aus Angst vor Schaden weniger und halten den Rücken steif. Diese Schonhaltung ist verständlich, macht den Alltag auf Dauer aber oft mühsamer. Besser: Bewegung dosieren statt vermeiden. Kurze, häufige Bewegungspausen sind für viele leichter in den Alltag einzubauen als ein langes Training am Wochenende. Zu Schmerzmitteln, Medikamenten und Nahrungsergänzung beraten dich Ärzt:in oder Apotheke. Ich gebe dazu keine Empfehlungen.
 
 ---
 
@@ -159,7 +163,7 @@ Die Übungen bauen aufeinander auf: Die ersten drei sind sanft und gut für den 
 
 ### ÜBUNG 06 · Rückenstrecker in Bauchlage
 - **Meta:** 2 Sätze × 8–10 Wiederholungen · mittel
-- **Ziel:** Rückenstrecker, oberer Rücken
+- **Ziel:** Rückenstrecker
 - **Ausführung:**
   1. Bauchlage, Arme neben dem Körper, Stirn am Boden.
   2. Zieh die Schulterblätter leicht zusammen.
@@ -179,6 +183,7 @@ Die Übungen bauen aufeinander auf: Die ersten drei sind sanft und gut für den 
   4. Stell sie mit derselben Bewegung kontrolliert wieder ab.
 - **Häufige Fehler:** runder Rücken, aus den Armen ziehen statt aus der Hüfte.
 - **Leichter / schwerer:** leichtes Gewicht oder ohne Gewicht üben / schwerere Kettlebell.
+- **Hinweis (legal N-3):** Lern das Hüftbeugen am besten zuerst ohne Gewicht oder mit Anleitung. Lass die Übung weg, solange du akute Schmerzen hast.
 - **Images:** EX-04-A alt: Gloria Jeschko zeigt Hüftbeugen mit Kettlebell: Startposition, Hüfte hinten, Rücken gerade · EX-04-B alt: Gloria Jeschko zeigt Hüftbeugen mit Kettlebell: Endposition, aufrecht stehend
 
 **Übersicht (`.prose-table`)** · caption: Die 7 Übungen im Überblick
@@ -208,20 +213,22 @@ Die Übungen bauen aufeinander auf: Die ersten drei sind sanft und gut für den 
 
 **H2:** Welche Übung hilft schnell bei Rückenschmerzen? (`#schnell`)
 
-**Antwort (answer-first):** Eine Übung, die bei jedem Rückenschmerz zuverlässig und schnell wirkt, gibt es nicht. Bei unspezifischen Kreuzschmerzen empfehlen Leitlinien, aktiv zu bleiben [QUELLE: NVL]. Viele empfinden ruhige Bewegung wie Gehen, Katze-Kuh oder sanftes Beckenkippen im Liegen als angenehm. Bei starken, ausstrahlenden oder unklaren Schmerzen geht die ärztliche Abklärung vor.
+**Antwort (answer-first):** Eine Übung, die bei jedem Rückenschmerz zuverlässig und schnell wirkt, gibt es nicht. Bei unspezifischen Kreuzschmerzen wird empfohlen, aktiv und in Bewegung zu bleiben [Q1]. Viele empfinden ruhige Bewegung wie Gehen, Katze-Kuh oder sanftes Beckenkippen im Liegen als angenehm. Bei starken, ausstrahlenden oder unklaren Schmerzen geht die ärztliche Abklärung vor.
 
 **H2:** Wie oft solltest du die Übungen für den unteren Rücken machen? (`#wie-oft`)
 
-**Antwort (answer-first):** Mach die Übungen zwei- bis dreimal pro Woche, mit mindestens einem Tag Pause dazwischen. Für Erwachsene werden muskelkräftigende Übungen an mindestens zwei Tagen pro Woche empfohlen [QUELLE: Österreichische Bewegungsempfehlungen 2020]. Eine Einheit dauert etwa 15–20 Minuten. Wenn sich alles leicht anfühlt, steigerst du Wiederholungen oder wählst die schwerere Variante.
+**Antwort (answer-first):** Mach die Übungen zwei- bis dreimal pro Woche, mit mindestens einem Tag Pause dazwischen. Laut den Österreichischen Bewegungsempfehlungen sollen Erwachsene an zwei oder mehr Tagen pro Woche muskelkräftigende Übungen machen [Q2]. Eine Einheit dauert etwa 15–20 Minuten. Wenn sich alles leicht anfühlt, steigerst du Wiederholungen oder wählst die schwerere Variante.
 
 **Table** · caption: Wochenplan für den unteren Rücken
 
 | Tag | Übungen | Umfang |
 |---|---|---|
-| Montag | Katze-Kuh, Beckenheben, Vierfüßlerstand diagonal, Seitstütz | je 2 Sätze, ca. 15 Minuten |
+| Montag | Katze-Kuh, Beckenheben, Vierfüßlerstand diagonal, Seitstütz | Katze-Kuh 1 Satz, die anderen je 2 Sätze, ca. 15 Minuten |
 | Mittwoch | Gehen oder Radfahren, locker | 20–30 Minuten |
-| Donnerstag | Katze-Kuh, Dead Bug, Rückenstrecker, Hüftbeugen | je 2 Sätze, ca. 15 Minuten |
-| Samstag | alle 7 Übungen | je 2 Sätze, ca. 20 Minuten |
+| Donnerstag | Katze-Kuh, Dead Bug, Rückenstrecker, Hüftbeugen | Katze-Kuh 1 Satz, die anderen je 2 Sätze, ca. 15 Minuten |
+| Samstag | alle 7 Übungen | Katze-Kuh 1 Satz, die anderen je 2 Sätze, ca. 20 Minuten |
+
+Hüftbeugen nimmst du erst dazu, wenn die Einstiegsübungen sicher sitzen. (legal N-4)
 
 Der obere Rücken und die Haltung kommen hier bewusst kurz. Dafür gibt es einen eigenen Artikel.
 - C link: „oberer Rücken & Haltung“ → `/ratgeber/haltung-verbessern-buerojob`
@@ -233,13 +240,13 @@ Der obere Rücken und die Haltung kommen hier bewusst kurz. Dafür gibt es einen
 **H2:** Häufige Fragen
 
 **F1 · Kann ich die Übungen jeden Tag machen?**
-**Antwort:** Die sanften Übungen wie Katze-Kuh oder Beckenheben kannst du täglich machen, wenn sie sich gut anfühlen. Für die kräftigenden Übungen wie Dead Bug, Seitstütz oder Hüftbeugen sind zwei bis drei Einheiten pro Woche mit Pausentagen sinnvoller. Dein Körper braucht Erholung, um stärker zu werden. Übe immer im schmerzfreien Bereich.
+**Antwort:** Die sanften Übungen wie Katze-Kuh oder Beckenheben kannst du täglich machen, wenn sie sich gut anfühlen. Für die kräftigenden Übungen wie Dead Bug, Seitstütz oder Hüftbeugen gilt die Empfehlung aus dem Abschnitt „Wie oft“: zwei bis drei Einheiten pro Woche mit Pausentagen. Dein Körper braucht Erholung, um stärker zu werden. Übe immer im schmerzfreien Bereich.
 
-**F2 · Brauche ich Geräte für die Übungen?**
+**F2 · Brauche ich für Rückenübungen zu Hause Geräte?**
 **Antwort:** Für sechs der sieben Übungen für den unteren Rücken brauchst du nur eine Matte oder einen Teppich. Für das Hüftbeugen ist eine Kettlebell oder Kurzhantel praktisch. Du kannst die Bewegung aber auch zuerst ohne Gewicht üben oder einen Rucksack mit ein paar Büchern verwenden. Wichtiger als das Gewicht ist eine saubere Technik.
 
 **F3 · Was mache ich, wenn eine Übung wehtut?**
-**Antwort:** Wenn eine Übung wehtut, hör mit dieser Übung auf. Probier die leichtere Variante oder einen kleineren Bewegungsumfang. Wird der Schmerz stärker, strahlt er ins Bein aus oder kommen Kribbeln oder Taubheit dazu, lass dich bitte ärztlich abklären. Ein leichtes Ziehen in den Muskeln ist dagegen normal, ein stechender Schmerz nicht.
+**Antwort:** Wenn eine Übung wehtut, hör mit dieser Übung auf. Probier die leichtere Variante oder einen kleineren Bewegungsumfang. Wird der Schmerz stärker, strahlt er ins Bein aus oder kommen Kribbeln oder Taubheit dazu, lass dich bitte ärztlich abklären. Bei Taubheit im Gesäß- oder Genitalbereich oder Problemen beim Wasserlassen: sofort 144. Ein leichtes Ziehen in den Muskeln ist dagegen normal, ein stechender Schmerz nicht.
 
 ---
 
@@ -256,21 +263,28 @@ Standard author box (identical in all articles):
 - **Link:** Mehr über Gloria Jeschko → `/#ueber-mich` · Image IMG-SH-01, `alt=""`
 
 ## S14 · Quellen
-1. [QUELLE: Nationale VersorgungsLeitlinie Nicht-spezifischer Kreuzschmerz, 2. Auflage, URL, abgerufen am]
-2. [QUELLE: gesundheit.gv.at – Rückenschmerzen, URL, abgerufen am]
-3. [QUELLE: NICE NG59 Low back pain and sciatica in over 16s, URL, abgerufen am]
-4. [QUELLE: Fonds Gesundes Österreich, Österreichische Bewegungsempfehlungen (2020), URL, abgerufen am]
+Only sources opened and verified in the SEO review (2026-11-30). „abgerufen am“ = 30. November 2026 [VERIFY: re-check on build day].
+1. [Q1] Öffentliches Gesundheitsportal Österreichs: Rückenschmerzen – Kreuzschmerzen (Stand der Seite: 20.12.2021), https://www.gesundheit.gv.at/krankheiten/koerper/schmerzen/rueckenschmerzen, abgerufen am 30. November 2026
+2. [Q2] Öffentliches Gesundheitsportal Österreichs: Bewegungsempfehlungen für Erwachsene (Stand der Seite: 08.06.2026), https://www.gesundheit.gv.at/leben/bewegung/gesund-durch-sport/bewegungsempfehlungen-erwachsene, abgerufen am 30. November 2026
+3. `[VERIFY: Österreichische Leitlinie unspezifischer Kreuzschmerz 2018 (BMASGK), Empf. 5-2-1]`: not yet confirmed (PDF text not readable). Do not publish this entry and do not cite it in the text until the coordinator has checked the page. Without it only 2 verified sources exist (YMYL target ≥3).
+Removed: NVL Kreuzschmerz and NICE NG59 (not opened, not verified). Article JSON-LD `citation`: Q1, Q2 (+ Q3 once confirmed).
 
 ## S15 · „Mehr zum Thema“
 - **Rückentraining in Wien** → RUE · **Haltung verbessern im Bürojob** → HB · **Übungen bei Nackenverspannung** → NA
 
 ---
 
-## Notes for reviewers
-- **Order:** H1 → lead → Kurz gesagt → A → TOC → C (upper half) → understanding → F → exercises. The RUE link comes after box C ✓.
-- **„Sofort“ H2 renamed** to „Welche Übung hilft schnell bei Rückenschmerzen?“ Legal §3.1 says never „sofort“. SEO loses the exact PAA phrase („sofort“). The body never promises speed. Coordinator: if SEO insists on „sofort“ in the H2, legal must rule.
-- **Exercise count = 7** (Title, H1 and table match). The order is beginner-first, which differs from the spec's list order.
-- **Doses** are standard starter ranges. Gloria should confirm them (`[VERIFY]`).
-- **H sentence** included (S7) because the topic touches painkillers. Mattress and painkiller questions are not answered.
-- **First-hand line** in S7 („In meinen Trainings fangen wir … nicht mit Schonung an“) is plausible from the live copy („Kraft statt Schonhaltung“). Gloria should confirm it.
-- Title 55 / meta 148. All H2 answers are 45–60 words.
+## Changelog v1→v2 (SEO + legal merged, D38: legal wins on claims)
+- **Sources (SEO M1/M2, legal N-7):** all NVL/NICE tokens replaced by Q1/Q2 (gesundheit.gv.at, both verified). The „weil sie die Beschwerden verlängern kann“ clause removed; now „Bettruhe und langes Sitzen sollten vermieden werden [Q1]“. „Leitlinien empfehlen“ became „wird empfohlen“ (no guideline is verified). The „Wie oft“ answer is reworded to the Q2 wording.
+- **Legal:** N-1 comparative claim softened (Bewegungspausen); N-2 intro sentence before box C; N-3 Hüftbeugen note; N-4 plan note; N-6 emergency line in F3. The „sofort“ H2 stays „schnell“ (legal §3.1; legal allows „sofort“ only in the question form with the adapted first sentence, coordinator decides).
+- **SEO:** S1 Katze-Kuh 1 Satz in the plan; S3 F2 retitled; S4 LWS/Hüftbeuger entities added, with the unsourced claim that shortened hip flexors tilt the pelvis dropped (legal wins; no source); S5 „oberer Rücken“ removed from Übung 06; S6 F1 refers to „Wie oft“.
+- **S2 (RUE links):** kept 3 (S7 after box C, S9, S12). If SEO limits it to 2, drop the S7 link only if legal §3.3 allows. Coordinator decides.
+- Title 55 / meta 148 unchanged. Meta says „Verspannung und Kreuzschmerzen“ (legal OK).
+
+## Offene [VERIFY]-Punkte
+1. Österreichische Leitlinie unspezifischer Kreuzschmerz 2018 (BMASGK), Empf. 5-2-1 (third source, not cited).
+2. Gloria: Sätze × Wiederholungen of all 7 exercises and the Wochenplan.
+3. Gloria: first-hand line „In meinen Trainings fangen wir … nicht mit Schonung an“ (S7).
+4. „abgerufen am“ dates for Q1/Q2 on build day.
+5. Dates `[PLACEHOLDER]`: Veröffentlicht / Stand = `datePublished` / `dateModified` = sitemap lastmod (filled at build).
+6. Coordinator: RUE link count (S2 above) and „schnell“ vs. „sofort“ H2.

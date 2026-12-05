@@ -3,20 +3,20 @@
 | Field | Value |
 |---|---|
 | Slug | `ratgeber/osteoporose-uebungen` · Wave 2 · **YMYL high** |
-| Version | v1 |
-| Status | draft |
-| Date | 2026-11-29 |
+| Version | v2 |
+| Status | merged (SEO R1 + legal R1, D38) |
+| Date | 2026-12-01 |
 | Primary keyword | osteoporose übungen |
 | Secondary | osteoporose übungen für zuhause, krafttraining osteoporose übungen, übungen gegen osteoporose (body only, as „Übungen bei Osteoporose“), osteoporose übungen für senioren, osteoporose gymnastik, sturzprophylaxe übungen |
 | Template / spec | T6 · `specs/ratgeber-osteoporose-uebungen.md` |
 | Primary landing | WOS → CTA `/krafttraining-wechseljahre-osteoporose-wien#termin` |
 
 **Open placeholders**
-- `[PLACEHOLDER: TT. Monat JJJJ]` Veröffentlicht (= schema `datePublished`). Stand: November 2026
-- `[QUELLE: …]` × 11 inline, 5 entries in Quellen (≥ 3 required)
+- `[PLACEHOLDER: TT. Monat JJJJ]` Veröffentlicht (= schema `datePublished`). Stand: November 2026 (dateModified = sitemap lastmod; build)
+- Sources: all inline `[QUELLE]` resolved to Q1–Q5 (S14). DVO guideline not cited (not verified)
 - `[VERIFY: Gloria – Dosierungen]`: sets × reps / hold times
-- `[VERIFY: Gloria – Praxissatz]`: first-hand line in S8
-- `[VERIFY: IMG-OS-01 motif]`
+- `[VERIFY: Gloria – Praxissatz]`: first-hand line in S8 (delete if not confirmed)
+- `[VERIFY: IMG-OS-01 motif]` and model/consent (Ad-10)
 
 ---
 
@@ -40,7 +40,7 @@
 - **Lead (≈ 55 words, entity anchor):** Von Gloria Jeschko, Sportwissenschafterin (MSc) und Personal Trainerin in Wien. Hier findest du 5 Übungen bei Osteoporose für Kraft und Gleichgewicht, die du mit Stuhl, Wand und Band zu Hause üben kannst. Dazu erfährst du, welche Bewegungen du eher meiden solltest, wie du Stürzen vorbeugst und wann du zuerst ärztlich abklären solltest.
 
 ## S2 · „Kurz gesagt“ (`.answer`)
-Bei Osteoporose kann gezieltes Kraft- und Gleichgewichtstraining helfen, Muskelkraft und Knochendichte zu erhalten und das Sturzrisiko zu senken, ergänzend zur ärztlichen Behandlung [QUELLE: DVO-Leitlinie Osteoporose]. Geeignet sind etwa Aufstehen vom Stuhl, Wandliegestütz, Rudern mit Band und Einbeinstand mit Halt. Vorsicht gilt bei Vorbeugen unter Last, starkem Verdrehen und Sprüngen. Starte nur mit ärztlicher Freigabe.
+Bei Osteoporose kann Kraft- und Gleichgewichtstraining helfen, Knochen zu fordern und das Sturzrisiko zu senken, ergänzend zur ärztlichen Behandlung [Q1, Q2]. Geeignet sind etwa Aufstehen vom Stuhl, Wandliegestütz, Rudern mit Band und Einbeinstand mit Halt. Vorsicht gilt bei Haltungen mit stark nach vorn gebeugtem Rücken, besonders unter Last, etwa bei Sit-ups. Ob Sprünge für dich passen, klärst du ärztlich. Starte nur mit ärztlicher Freigabe.
 
 ## S3 · Notes A + B + H (one `.note` aside, three paragraphs, verbatim)
 - **A:** **Wichtig:** Ich bin Sportwissenschafterin und Trainerin, keine Ärztin und keine Physiotherapeutin. Mein Training ersetzt keine Diagnose und keine Behandlung. Bei akuten, starken oder unklaren Beschwerden lass dich bitte zuerst ärztlich abklären.
@@ -79,26 +79,28 @@ Bei Osteoporose gilt besonders: Treten **plötzlich starke Rückenschmerzen nach
 
 **H2:** Was hilft bei Osteoporose? (`#was-hilft`)
 
-**Antwort (answer-first):** Die Behandlung der Osteoporose legt deine Ärztin oder dein Arzt fest, oft auch mit Medikamenten. Bewegung und Krafttraining sind ein wichtiger Baustein: Gezieltes Kraft- und Gleichgewichtstraining kann helfen, Muskelkraft und Knochendichte zu erhalten und Stürzen vorzubeugen, ergänzend zur ärztlichen Behandlung [QUELLE: DVO-Leitlinie Osteoporose]. Training ersetzt keine Medikamente.
+**Antwort (answer-first):** Die Behandlung der Osteoporose legt deine Ärztin oder dein Arzt fest, oft auch mit Medikamenten. Bewegung und Krafttraining sind ein wichtiger Baustein: Gezieltes Kraft- und Gleichgewichtstraining kann helfen, Knochen zu fordern und das Sturzrisiko zu senken, ergänzend zur ärztlichen Behandlung [Q1, Q2]. Training ersetzt keine Medikamente.
 
-Knochen reagieren auf Belastung. Wenn Muskeln an ihnen ziehen und das Körpergewicht auf ihnen lastet, bekommen sie einen Reiz [QUELLE: gesundheit.gv.at – Osteoporose / Bewegung]. Genauso wichtig ist die Muskelkraft selbst: Kräftige Beine und ein gutes Gleichgewicht können helfen, sicherer zu gehen und seltener zu stürzen [QUELLE: WHO 2020]. Das zählt bei Osteoporose doppelt, weil ein Sturz eher zu einem Knochenbruch führen kann [QUELLE: gesundheit.gv.at – Osteoporose].
+Knochen reagieren auf Belastung: Bestimmte Aktivitäten, bei denen die Muskeln gefordert werden, können die knochenaufbauenden Zellen aktivieren [Q1]. Genauso wichtig ist die Muskelkraft selbst: Kräftige Beine helfen, stabil zu stehen und zu gehen [Q4], und gezieltes Gleichgewichtstraining kann helfen, Stürze zu vermeiden [Q1].
 
 Was Training leisten kann und was nicht:
 
 | Training kann … | Training kann nicht … |
 |---|---|
-| helfen, Muskelkraft und Knochendichte zu erhalten (ergänzend) | Osteoporose heilen oder rückgängig machen |
+| helfen, Muskelkraft zu erhalten und die Knochen zu fordern, ergänzend zur ärztlichen Behandlung | Osteoporose heilen oder rückgängig machen |
 | Gleichgewicht und Sicherheit im Alltag fördern | Medikamente ersetzen |
-| zu einer aufrechteren Haltung beitragen | eine ärztliche Kontrolle ersetzen |
+| zu einer aufrechteren Haltung beitragen [Q2] | eine ärztliche Kontrolle ersetzen |
 
 **H2:** Welche Bewegungen solltest du bei Osteoporose meiden? (`#meiden`)
 
-**Antwort (answer-first):** Bei Osteoporose raten Fachleute meist zur Vorsicht bei kräftigem Vorbeugen des Rückens unter Last, starkem Verdrehen der Wirbelsäule und ruckartigen Bewegungen [QUELLE: Royal Osteoporosis Society, Strong, Steady and Straight]. Dazu gehören Sit-ups und Crunches. Welche Bewegungen für dich tabu sind, hängt von deinem Befund und deinem Sturzrisiko ab. Das klärst du individuell mit deiner Ärztin oder deinem Arzt.
+**Antwort (answer-first):** Bei Osteoporose raten Fachleute zur Vorsicht bei Haltungen, in denen die Wirbelsäule stark nach vorn gebeugt ist, besonders unter Last [Q2]. Dazu gehören Übungen wie Sit-ups und Crunches. Drehbewegungen machst du ruhig und kontrolliert, ohne Schwung. Welche Bewegungen für dich passen, hängt von deinem Befund und deinem Sturzrisiko ab. Das klärst du mit deiner Ärztin oder deinem Arzt.
 
-Im Alltag helfen ein paar einfache Regeln [QUELLE: ROS, Strong, Steady and Straight]:
-- **Heben aus Hüfte und Knien:** Geh beim Heben in die Knie und beug dich aus der Hüfte, statt den Rücken rund zu machen. Halte Lasten nah am Körper.
-- **Drehen mit den Füßen:** Wenn du dich umdrehst, dreh dich mit den Füßen mit, statt nur den Oberkörper zu verdrehen.
+Im Alltag helfen ein paar einfache Regeln:
+- **Heben aus Hüfte und Knien:** Geh beim Heben in die Knie und beug dich aus der Hüfte, statt den Rücken rund zu machen [Q2]. Halte Lasten nah am Körper.
+- **Ruhig drehen:** Dreh dich ruhig und kontrolliert. Wenn du dich im Alltag umdrehst, geh mit den Füßen mit.
 - **Langsam statt ruckartig:** Ruckartige Bewegungen und Sprünge gehören nicht zu den Übungen in diesem Artikel.
+
+Wenn du schon Wirbelkörperbrüche oder mehrere Brüche nach leichten Stürzen hattest, lass dich vor dem Üben individuell ärztlich oder physiotherapeutisch beraten [Q2].
 
 Diese Regeln sind allgemeine Hinweise. Wenn deine Ärztin, dein Arzt oder deine Physiotherapeutin dir etwas anderes empfiehlt, gilt das.
 
@@ -110,13 +112,15 @@ Diese Regeln sind allgemeine Hinweise. Wenn deine Ärztin, dein Arzt oder deine 
 
 **H2:** Welche Übungen sind bei Osteoporose geeignet?
 
-**Antwort (answer-first):** Bei Osteoporose eignen sich Übungen, die Kraft, Gleichgewicht und eine aufrechte Haltung trainieren: Aufstehen vom Stuhl, Wandliegestütz, Rudern mit Band, Einbeinstand und Fersenheben, jeweils mit Halt [QUELLE: ROS, Strong, Steady and Straight]. Sie lassen sich gut dosieren und zu Hause üben. Ob sie für dich passen und wie viel Belastung richtig ist, klärst du vorher ärztlich.
+**Antwort (answer-first):** Bei Osteoporose werden Übungen für Kraft, Gleichgewicht und eine aufrechte Haltung empfohlen [Q2]. Beispiele, die sich gut dosieren und zu Hause üben lassen: Aufstehen vom Stuhl, Wandliegestütz, Rudern mit Band, Einbeinstand und Fersenheben, jeweils mit Halt. Ob sie für dich passen und wie viel Belastung richtig ist, klärst du vorher ärztlich.
 
 Alle 5 Übungen machst du im Stehen oder auf einem Stuhl. Du musst dich nicht auf den Boden legen und wieder aufstehen. Jede Übung hat eine Variante mit Halt. Im Training beginne ich bei Osteoporose meist mit genau solchen Übungen und steigere erst, wenn sie sich sicher anfühlen. [VERIFY: Gloria – Praxissatz]
 
 **`.note` box F (verbatim, directly before exercise 1):** Diese Übungen sind allgemeine Beispiele für gesunde Erwachsene ohne akute Beschwerden. Sie sind keine individuelle Empfehlung. Übe langsam, kontrolliert und im schmerzfreien Bereich. Werden Schmerzen stärker oder strahlen sie aus, hör auf und lass dich ärztlich abklären. Bei Diagnosen, nach Operationen oder in der Schwangerschaft klär bitte vorher mit deiner Ärztin oder deinem Arzt, ob die Übungen für dich passen.
 
-Added sentence (directly under box F, same `.note` or plain text): Mit Osteoporose machst du diese Übungen nur nach ärztlicher Freigabe.
+**Last sentence of the same `.note` F (legal N-5, Ad-14; must not be separated):** Mit Osteoporose machst du diese Übungen nur nach ärztlicher Freigabe.
+
+**Pre-start sentence (legal N-7):** repeat the first sentence of „Bevor du startest“ (S10) directly after this `.note`: Wenn du länger nicht aktiv warst oder Vorerkrankungen hast, sprich vor dem Start mit deiner Ärztin oder deinem Arzt.
 
 ### ÜBUNG 01 · Aufstehen vom Stuhl
 - **Meta:** 2–3 Sätze × 6–10 Wiederholungen · Einstieg · Stuhl
@@ -206,17 +210,17 @@ Added sentence (directly under box F, same `.note` or plain text): Mit Osteoporo
 | Einbeinstand mit Halt | Gleichgewicht | 2–3 × 10–30 s pro Seite | Stuhllehne oder Arbeitsplatte |
 | Fersenheben mit Halt | Waden, Gleichgewicht | 2–3 × 10–15 | Stuhllehne |
 
-Eine Einheit dauert etwa 15–20 Minuten. Fang mit einem Satz pro Übung an und nimm erst den zweiten dazu, wenn sich alles sicher anfühlt. Für Erwachsene werden muskelkräftigende Übungen an mindestens zwei Tagen pro Woche empfohlen [QUELLE: Österreichische Bewegungsempfehlungen]. Wie viel Belastung bei Osteoporose für dich passt, besprichst du mit deiner Ärztin oder deinem Arzt.
+Eine Einheit dauert etwa 15–20 Minuten. Fang mit einem Satz pro Übung an und nimm erst den zweiten dazu, wenn sich alles sicher anfühlt. Für Erwachsene werden muskelkräftigende Übungen an mindestens zwei Tagen pro Woche empfohlen [Q5]. Wie viel Belastung bei Osteoporose für dich passt, besprichst du mit deiner Ärztin oder deinem Arzt.
 
 **H2:** Wie beugst du Stürzen vor? (`#stuerze`)
 
-**Antwort (answer-first):** Stürzen vorbeugen kannst du vor allem mit regelmäßigem Kraft- und Gleichgewichtstraining. Es kann dazu beitragen, das Sturzrisiko zu senken [QUELLE: WHO 2020]. Für ältere Erwachsene empfiehlt die WHO solches Training an mindestens drei Tagen pro Woche. Im Alltag helfen außerdem gutes Licht, feste Schuhe und ein Zuhause ohne Stolperfallen [QUELLE: gesundheit.gv.at – Sturzprävention].
+**Antwort (answer-first):** Stürzen vorbeugen kannst du vor allem mit regelmäßigem Kraft- und Gleichgewichtstraining. Es kann dazu beitragen, das Sturzrisiko zu senken [Q2, Q3]. Für ältere Erwachsene empfiehlt die WHO vielseitige Bewegung mit Schwerpunkt auf Gleichgewicht und Kraft an mindestens drei Tagen pro Woche [Q3]. Im Alltag helfen außerdem gutes Licht, feste Schuhe und ein Zuhause ohne Stolperfallen.
 
 Ein paar Ideen für deinen Alltag:
 - **Stolperfallen weg:** Kabel, lose Teppiche und Dinge am Boden wegräumen.
 - **Licht:** Ein Nachtlicht im Flur hilft beim Weg ins Bad.
 - **Gleichgewicht nebenbei:** Beim Zähneputzen oder Warten auf das Teewasser kurz auf einem Bein stehen, mit einer Hand an der Arbeitsplatte.
-- **Gehen:** Regelmäßige Spaziergänge halten die Beine kräftig und trainieren das Gleichgewicht.
+- **Gehen:** Regelmäßige Spaziergänge können helfen, die Beine kräftig zu halten.
 
 Wenn dir oft schwindlig ist oder du in letzter Zeit gestürzt bist, sprich bitte mit deiner Ärztin oder deinem Arzt. Das gehört abgeklärt, bevor du mehr trainierst. Krafttraining für alle ab 50, unabhängig von Osteoporose, findest du auf einer eigenen Seite.
 - C link (sibling): „Krafttraining ab 50“ → `/krafttraining-50plus-wien`
@@ -230,10 +234,10 @@ Wenn dir oft schwindlig ist oder du in letzter Zeit gestürzt bist, sprich bitte
 **H2:** Häufige Fragen
 
 **F1 · Wie oft sollte ich die Osteoporose-Übungen machen?**
-**Antwort:** Die kräftigenden Übungen machst du am besten an zwei bis drei Tagen pro Woche, mit einem Pausentag dazwischen [QUELLE: Österreichische Bewegungsempfehlungen]. Gleichgewichtsübungen wie den Einbeinstand mit Halt kannst du gern öfter einbauen, auch täglich für ein paar Minuten. Wie viel bei Osteoporose für dich passt, klärst du mit deiner Ärztin oder deinem Arzt.
+**Antwort:** Die kräftigenden Übungen machst du am besten an zwei bis drei Tagen pro Woche, mit einem Pausentag dazwischen. Für Erwachsene werden mindestens zwei Tage empfohlen [Q5]. Gleichgewichtsübungen wie den Einbeinstand mit Halt kannst du gern öfter einbauen, auch täglich für ein paar Minuten. Wie viel bei Osteoporose für dich passt, klärst du mit deiner Ärztin oder deinem Arzt.
 
 **F2 · Kann ich die Übungen auch machen, wenn ich keine Osteoporose habe?**
-**Antwort:** Ja. Die Übungen in diesem Artikel eignen sich für viele Erwachsene, die Kraft und Gleichgewicht trainieren möchten. Regelmäßiges Krafttraining kann dazu beitragen, Muskeln und Knochen zu erhalten [QUELLE: gesundheit.gv.at – Osteoporose-Vorbeugung]. Ob du ein erhöhtes Osteoporose-Risiko hast, kann nur deine Ärztin oder dein Arzt beurteilen.
+**Antwort:** Ja. Die Übungen in diesem Artikel eignen sich für viele Erwachsene, die Kraft und Gleichgewicht trainieren möchten. Regelmäßiges Krafttraining kann dazu beitragen, Muskeln und Knochen zu erhalten [Q1]. Ob du ein erhöhtes Osteoporose-Risiko hast, kann nur deine Ärztin oder dein Arzt beurteilen.
 
 **F3 · Was mache ich, wenn ich bei einer Übung unsicher stehe?**
 **Antwort:** Wenn du bei einer Übung unsicher stehst, hör auf und halte dich gut fest. Wähl beim nächsten Mal die Variante mit mehr Halt, zum Beispiel beide Hände auf der Stuhllehne. Wird dir schwindlig, setz dich hin und mach eine Pause. Kommt das öfter vor oder bist du gestürzt, lass dich bitte ärztlich abklären.
@@ -248,20 +252,39 @@ Wenn dir oft schwindlig ist oder du in letzter Zeit gestürzt bist, sprich bitte
 ## S13 · Author box
 Standard author box (see `ratgeber__uebungen-unterer-ruecken.md` S13). Image IMG-SH-01, `alt=""`.
 
-## S14 · Quellen
-1. [QUELLE: Dachverband Osteologie (DVO), Leitlinie Prophylaxe, Diagnostik und Therapie der Osteoporose, aktuelle Fassung, URL, abgerufen am]
-2. [QUELLE: gesundheit.gv.at – Osteoporose (incl. Vorbeugung/Bewegung), URL, abgerufen am]
-3. [QUELLE: Royal Osteoporosis Society, Strong, Steady and Straight – expert consensus statement on physical activity and exercise for osteoporosis (2019), URL, abgerufen am]
-4. [QUELLE: WHO Guidelines on physical activity and sedentary behaviour (2020), older adults, URL, abgerufen am]
-5. [QUELLE: gesundheit.gv.at – Sturzprävention / Stürze im Alter vermeiden, URL, abgerufen am]
-6. [QUELLE: Österreichische Bewegungsempfehlungen für Erwachsene, gesundheit.gv.at, URL, abgerufen am] (verified for RUE: https://www.gesundheit.gv.at/leben/bewegung/gesund-durch-sport/bewegungsempfehlungen-erwachsene)
+## S14 · Quellen (verified by SEO review 2026-11-30; set as `citation` in JSON-LD; build links each `[Qn]` to its entry)
+1. [Q1] Gesundheitsportal Österreich: „Osteoporose: Vorbeugung & Behandlung“, zuletzt aktualisiert 4.7.2022. https://www.gesundheit.gv.at/krankheiten/koerper/osteoporose/therapie (abgerufen am 30.11.2026)
+2. [Q2] Brooke-Wavell K et al.: Strong, steady and straight: UK consensus statement on physical activity and exercise for osteoporosis. Br J Sports Med 2022;56(15):837–846 (Royal Osteoporosis Society). https://pmc.ncbi.nlm.nih.gov/articles/PMC9304091 (abgerufen am 30.11.2026)
+3. [Q3] Bull FC et al.: World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med 2020;54:1451. https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/ (abgerufen am 30.11.2026)
+4. [Q4] Gesundheitsportal Österreich: „Bewegung im Alter“, zuletzt aktualisiert 15.9.2025. https://www.gesundheit.gv.at/leben/altern/bewegung-senioren (abgerufen am 30.11.2026)
+5. [Q5] Gesundheitsportal Österreich: „Bewegungsempfehlungen für Erwachsene“, zuletzt aktualisiert 8.6.2026. https://www.gesundheit.gv.at/leben/bewegung/gesund-durch-sport/bewegungsempfehlungen-erwachsene (abgerufen am 30.11.2026)
 
 ## S15 · „Mehr zum Thema“
 - **Krafttraining bei Osteoporose in Wien** → WOS · **Krafttraining ab 50** → 50P · **Krafttraining für Frauen** → KF
 
 ---
 
-## Notes for reviewers
+## Changelog v1→v2 (D38: legal wins on claims)
+- **Legal B-1 (blocking) resolved:** twisting caution removed (Q2 says twisting is safe if smooth). Caution now identical in substance to the approved WOS v2 deck (Ad-12/Ad-15): strong spinal flexion especially under load, sit-ups as example [Q2]; twisting slow and controlled; jumps decided by the doctor; individual advice after vertebral fractures or multiple low-trauma fractures [Q2]. Applied in S2, `#meiden` answer, bullet „Ruhig drehen“ (no source tag) and the added fracture sentence. „Crunches“ kept as an example (legal allowed it; SEO R3 asked to drop it).
+- **SEO R1 + legal N-1:** S2 and `#was-hilft` answer: „Knochen zu fordern und das Sturzrisiko zu senken, ergänzend zur ärztlichen Behandlung“ [Q1, Q2]. DVO guideline not cited.
+- **SEO R2 + legal N-3/N-4:** bone paragraph per Q1/Q4; „Sturz … Knochenbruch“ sentence deleted; Gleichgewichtstraining „kann helfen“.
+- **SEO R4:** `#uebungen` answer: principles from Q2, the five exercises as examples.
+- **SEO R5 + legal N-6:** Stürze, F1, F2, table sentence use Q1–Q5; household-advice tag removed (Sturzprävention page unverified); WHO sentence in Q3 form; Spaziergänge „können helfen“.
+- **SEO R6:** Quellen = Q1–Q5; ROS corrected to Br J Sports Med 2022 (not 2019).
+- **Legal N-2/SEO R7:** table row 1 qualified in the cell; row 3 kept with [Q2].
+- **Legal N-5:** Freigabe sentence is the last sentence of the same `.note` as F (Ad-14). **N-7:** first sentence of the pre-start text repeated after F.
+- Not changed: warning H2 does not name „Wirbelbruch“ (legal approved). Praxissatz (N-8) stays `[VERIFY]`.
+
+## Open [VERIFY] / PLACEHOLDER at v2
+1. `[PLACEHOLDER: TT. Monat JJJJ]` Veröffentlicht (build; dateModified = sitemap lastmod).
+2. `[VERIFY: Gloria – Dosierungen]` sets × reps / hold times (5 exercises, S10 table).
+3. `[VERIFY: Gloria – Praxissatz]` S8: delete if not confirmed.
+4. `[VERIFY: IMG-OS-01 motif]`: model not a client or written consent naming page and topic (Ad-10); EX-10 chair variant photo (build).
+5. Household fall tips have no source (general advice); the Sturzprävention page stays unverified.
+6. Human lawyer §8 item 1 (training diagnosed clients) applies; DVO guideline not opened, not cited.
+7. Build: remove all `[VERIFY]` lines before `public/`.
+
+## Notes for reviewers (v1, kept for history)
 - **Order:** H1 → lead → Kurz gesagt (with „ergänzend zur ärztlichen Behandlung“) → A + B + H → TOC → warning H2 + box C → understanding → F (+ Freigabe sentence) → exercises → inline CTA → zu Hause → Stürze + pre-start + E. The WOS link comes after box C ✓.
 - **Warning H2:** box C verbatim, plus one sentence on sudden strong back pain after minor strain. I deliberately **did not name the possible cause** („Wirbelbruch“). That would explain a symptom, which is close to the RED „Wie macht sich Osteoporose bemerkbar?“. Legal: if you want the cause named for urgency, suggested text: „… weil dahinter ein Wirbelbruch stecken kann“.
 - **RED questions not answered:** „Wie macht sich Osteoporose bemerkbar?“, „Was tun bei Osteoporose im Rücken?“, all Calcium/Vitamin D/Kollagen/Magnesium/Brot/Fleisch questions (D15: note H only, no bridge sentence about diet, no FAQ), Wechseljahre duration, Vibrationsplatte, Liebscher & Bracht.

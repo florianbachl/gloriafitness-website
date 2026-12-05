@@ -3,9 +3,9 @@
 | Field | Value |
 |---|---|
 | Slug | `ratgeber/haltung-verbessern-buerojob` · Wave 2 · YMYL low–medium |
-| Version | v1 |
-| Status | draft |
-| Date | 2026-11-29 |
+| Version | v2 |
+| Status | merged (SEO R1 + legal R1, D38) |
+| Date | 2026-11-30 |
 | Primary keyword | übungen aufrechte haltung |
 | Secondary | oberer rücken übungen (owned here), gerade haltung übungen, bessere haltung übungen, haltung verbessern übungen, rückenschmerzen bürojob |
 | Template / spec | T6 · `specs/ratgeber-haltung-verbessern-buerojob.md` |
@@ -13,7 +13,7 @@
 
 **Open placeholders**
 - `[PLACEHOLDER: TT. Monat JJJJ]` Veröffentlicht (= schema `datePublished`). Stand: November 2026
-- `[QUELLE: …]` × 7 inline, 4 entries in Quellen
+- Sources: all inline `[QUELLE]` resolved to Q1–Q3 (S14); AUVA, Steh-Sitz-Review and „keine richtige Haltung“ sources dropped (not verified)
 - `[VERIFY: Gloria – Dosierungen]`
 - `[VERIFY: IMG-HB-01 motif]`
 
@@ -41,7 +41,7 @@ Legal fallback (SEO §1.1) if „Haltung verbessern“ in Title/H1 is rejected: 
 - **Lead (≈ 55 words, entity anchor):** Von Gloria Jeschko, Sportwissenschafterin (MSc) und Personal Trainerin in Wien. Wer viele Stunden am Schreibtisch sitzt, spürt das oft in Nacken, Schultern und oberem Rücken. Hier findest du 6 Übungen für eine aufrechte Haltung, die du zu Hause oder im Büro machen kannst, einen 10-Minuten-Plan für den Arbeitstag und klare Hinweise, wann du zuerst ärztlich abklären solltest.
 
 ## S2 · „Kurz gesagt“ (`.answer`)
-Eine einzige richtige Haltung gibt es nicht. Wichtiger ist, die Position oft zu wechseln und den oberen Rücken zu kräftigen [QUELLE: Haltung und Positionswechsel]. Übungen wie Wand-Engel, Y-T-W und Kinn zurückschieben können zu einer aufrechteren Haltung beitragen. Steh regelmäßig auf, unterbrich langes Sitzen und übe zwei- bis dreimal pro Woche im schmerzfreien Bereich.
+Die eine perfekte Haltung, die du den ganzen Tag halten musst, gibt es nicht. Wichtiger ist Abwechslung: Wer im Sitzen arbeitet, soll möglichst oft die Sitzposition ändern [Q2]. Übungen wie Wand-Engel, Y-T-W und Kinn zurückschieben können zu einer aufrechteren Haltung beitragen. Steh regelmäßig auf, unterbrich langes Sitzen und übe zwei- bis dreimal pro Woche im schmerzfreien Bereich.
 
 ## S3 · Note A (`.note`, verbatim)
 **Wichtig:** Ich bin Sportwissenschafterin und Trainerin, keine Ärztin und keine Physiotherapeutin. Mein Training ersetzt keine Diagnose und keine Behandlung. Bei akuten, starken oder unklaren Beschwerden lass dich bitte zuerst ärztlich abklären.
@@ -65,14 +65,15 @@ Eine einzige richtige Haltung gibt es nicht. Wichtiger ist, die Position oft zu 
 
 **H2:** Wann solltest du zuerst zum Arzt?
 
-Verspannungen vom Sitzen sind häufig. Bei diesen Zeichen geht die ärztliche Abklärung aber vor:
+Verspannungen vom Sitzen sind häufig. Bei diesen Zeichen geht die ärztliche Abklärung aber vor, bei manchen sofort:
 
 **`.note` box C (verbatim):**
 > **Bitte nicht trainieren, sondern sofort den Notruf 144 wählen oder in die Notaufnahme gehen, wenn** zu Rückenschmerzen eines davon dazukommt: Taubheit im Genital- oder Gesäßbereich, neue Probleme beim Wasserlassen oder Stuhlgang, rasch zunehmende Schwäche oder Lähmung in einem Bein.
 > **Rasch ärztlich abklären** (Hausärzt:in oder Gesundheitsnummer **1450**), wenn die Schmerzen nach einem Sturz oder Unfall begonnen haben, ins Bein ausstrahlen und mit Kribbeln oder Taubheit einhergehen, nachts oder in Ruhe stark sind, mit Fieber oder ungewolltem Gewichtsverlust auftreten, du eine Krebserkrankung oder Osteoporose hast oder die Schmerzen trotz Schonung über Wochen nicht besser werden.
+> **Sofort Notruf 144**, wenn zu Nackenschmerzen plötzlich stärkster Kopfschmerz, Sprach-, Seh- oder Schluckstörungen, Taubheit im Gesicht, Lähmungen oder starker Schwindel kommen. **Rasch ärztlich abklären**, wenn die Beschwerden nach einem Unfall (z. B. Auffahrunfall) begonnen haben, in Arm oder Hand ausstrahlen, mit Kribbeln, Taubheit oder Kraftverlust einhergehen oder mit Fieber auftreten.
 > *Diese Liste ist nicht vollständig und ersetzt keine ärztliche Einschätzung.*
 
-Strahlen Beschwerden vom Nacken in Arm oder Hand aus oder kommen Kribbeln oder Kraftverlust dazu, lass dich ebenfalls rasch ärztlich abklären.
+(Box C + box D verbatim in one `.note`, one shared closing line, legal B-1. Optional „Mehr Informationen“ link, not as proof of the box: gesundheit.gv.at Nackenschmerzen [Q2].)
 
 ---
 
@@ -80,21 +81,21 @@ Strahlen Beschwerden vom Nacken in Arm oder Hand aus oder kommen Kribbeln oder K
 
 **H2:** Kann man eine schlechte Haltung korrigieren? (`#korrigieren`)
 
-**Antwort (answer-first):** Ja, aber anders, als viele denken. Eine einzige „richtige“ Haltung, die du den ganzen Tag halten solltest, gibt es nicht [QUELLE: Haltung und Positionswechsel]. Ungünstig ist eher, sehr lange in derselben Position zu bleiben. Regelmäßige Bewegung, Positionswechsel und ein kräftiger oberer Rücken können zu einer aufrechteren Haltung beitragen.
+**Antwort (answer-first):** Ja, aber anders, als viele denken. Die eine perfekte Haltung, die du den ganzen Tag halten musst, gibt es nicht. Wichtiger ist Abwechslung: Wer im Sitzen arbeitet, soll möglichst oft die Sitzposition ändern [Q2]. Ungünstig ist eher, sehr lange in derselben Position zu bleiben. Regelmäßige Bewegung, Positionswechsel und ein kräftiger oberer Rücken können zu einer aufrechteren Haltung beitragen.
 
-Haltung ist keine feste Eigenschaft, sondern etwas, das sich ständig verändert. Wenn du dich zurücklehnst, nach vorn beugst oder die Beine überschlägst, ist das nicht „falsch“. Ein guter Merksatz: Die beste Haltung ist die nächste. Wer sich dauernd zwingt, kerzengerade zu sitzen, verspannt sich oft eher.
+Haltung ist keine feste Eigenschaft, sondern etwas, das sich ständig verändert. Wenn du dich zurücklehnst, nach vorn beugst oder die Beine überschlägst, ist das nicht „falsch“. Ein guter Merksatz: Die beste Haltung ist die nächste.
 
-Was wirklich hilft, ist ein Mix:
+Was helfen kann, ist ein Mix:
 - **Abwechslung:** zwischen Sitzen, Stehen und Gehen wechseln.
 - **Kraft:** Muskeln zwischen den Schulterblättern und im oberen Rücken kräftigen. Dann fällt es leichter, länger aufrecht zu sitzen.
 - **Beweglichkeit:** Brustwirbelsäule und Hüfte regelmäßig bewegen, die beim Sitzen wenig zu tun haben.
-- **Arbeitsplatz:** Bildschirm, Sessel und Tisch so einstellen, dass du entspannt sitzen kannst [QUELLE: AUVA / Arbeitsinspektion – Bildschirmarbeitsplatz].
+- **Arbeitsplatz:** Ein geeigneter Sessel und ein ergonomisch eingerichteter Arbeitsplatz können helfen, Rückenschmerzen vorzubeugen [Q3].
 
-Bei Rückenschmerzen im Bürojob gilt dasselbe wie bei unspezifischen Kreuzschmerzen allgemein: Aktiv bleiben ist meist besser als Schonung [QUELLE: gesundheit.gv.at – Rückenschmerzen]. Bei Warnzeichen geht die ärztliche Abklärung vor.
+Bei Rückenschmerzen wird empfohlen, aktiv und in Bewegung zu bleiben, Bettruhe und langes Sitzen sollten vermieden werden [Q3]. Bei Warnzeichen geht die ärztliche Abklärung vor.
 
 **H2:** Wie oft am Tag solltest du aufstehen? (`#aufstehen`)
 
-**Antwort (answer-first):** Steh am besten alle 30 bis 60 Minuten kurz auf und beweg dich ein paar Minuten [QUELLE: Österreichische Bewegungsempfehlungen, Sitzen]. Die Bewegungsempfehlungen raten, langes Sitzen möglichst oft zu unterbrechen. Schon der Gang zum Drucker, ein Telefonat im Stehen oder ein Glas Wasser holen zählt. Kurze, häufige Pausen helfen eher als eine lange.
+**Antwort (answer-first):** Steh zwischendurch immer wieder kurz auf und beweg dich ein paar Minuten. Die Österreichischen Bewegungsempfehlungen raten, lang andauerndes Sitzen möglichst zu vermeiden und immer wieder durch Bewegung zu unterbrechen [Q1]. Schon der Gang zum Drucker, ein Telefonat im Stehen oder ein Glas Wasser holen zählt. Kurze, häufige Pausen lassen sich leichter in den Arbeitstag einbauen als eine lange.
 
 Ideen für Mikropausen am Schreibtisch:
 - Telefonate im Stehen oder Gehen führen.
@@ -110,7 +111,7 @@ Ideen für Mikropausen am Schreibtisch:
 
 **H2:** Welche Übungen können zu einer besseren Haltung beitragen?
 
-**Antwort (answer-first):** Zu einer besseren Haltung können Übungen beitragen, die den oberen Rücken kräftigen und Brustwirbelsäule und Hüfte beweglich halten. Dazu gehören Wand-Engel, Y-T-W in Bauchlage, Kinn zurückschieben, Mobilisation auf der Rolle, Hüftbeuger-Dehnung und Drehdehnung im Sitzen. Übe sie zwei- bis dreimal pro Woche, einzelne auch täglich am Schreibtisch.
+**Antwort (answer-first):** Zu einer aufrechten Haltung können vor allem Übungen beitragen, die den oberen Rücken kräftigen und Brustwirbelsäule und Hüfte beweglich halten. Dazu gehören Wand-Engel, Y-T-W in Bauchlage, Kinn zurückschieben, Mobilisation auf der Rolle, Hüftbeuger-Dehnung und Drehdehnung im Sitzen. Übe sie zwei- bis dreimal pro Woche, einzelne auch täglich am Schreibtisch.
 
 **Übersicht (`.prose-table`)** · caption: Die 6 Übungen für eine aufrechte Haltung im Überblick [VERIFY: Gloria – Dosierungen]
 
@@ -149,7 +150,7 @@ Ideen für Mikropausen am Schreibtisch:
   2. Stell die Füße auf, das Gesäß bleibt am Boden, die Hände stützen locker den Hinterkopf.
   3. Lehn dich beim Ausatmen sanft über die Rolle nach hinten.
   4. Komm zurück, verschieb die Rolle eine Handbreit und wiederhole.
-- **Häufige Fehler:** Rolle unter dem unteren Rücken, am Kopf ziehen, zu weit nach hinten.
+- **Häufige Fehler:** Rolle unter dem unteren Rücken, am Kopf ziehen, zu weit nach hinten. Bei Osteoporose vorher ärztlich klären, ob die Übung passt.
 - **Leichter / schwerer:** ein fest eingerolltes Handtuch statt der Rolle / am Ende einen Atemzug lang halten.
 - **Images:** EX-13-A alt: Gloria Jeschko zeigt die Mobilisation der Brustwirbelsäule: Startposition, Rolle unter dem oberen Rücken · EX-13-B alt: Gloria Jeschko zeigt die Mobilisation der Brustwirbelsäule: Endposition, sanft über die Rolle gestreckt
 
@@ -229,8 +230,8 @@ Beim Sitzen sind die Hüften stundenlang gebeugt und der Oberkörper dreht sich 
 
 | Zeitpunkt | Übung | Dauer |
 |---|---|---|
-| Arbeitsbeginn | Wand-Engel, 10 × | 1 Minute |
-| Vormittag | Kinn zurückschieben, 10 × | 1 Minute |
+| Arbeitsbeginn | Wand-Engel, 8–10 × | 1 Minute |
+| Vormittag | Kinn zurückschieben, 8–10 × | 1 Minute |
 | Mittag | kurzer Spaziergang + Drehdehnung im Sitzen | 5 Minuten |
 | Nachmittag | Hüftbeuger-Dehnung, 30 Sekunden pro Seite | 2 Minuten |
 | Jede Stunde | aufstehen, ein paar Schritte gehen | 1 Minute |
@@ -240,7 +241,7 @@ Tipp: Stell dir einen Wecker oder eine Kalendererinnerung. Gerade an vollen Tage
 
 **H2:** Was bringt ein Stehschreibtisch?
 
-**Antwort (answer-first):** Ein Stehschreibtisch kann helfen, Sitzzeiten zu unterbrechen und öfter die Position zu wechseln [QUELLE: Österreichische Bewegungsempfehlungen, Sitzen / Review Steh-Sitz-Arbeitsplätze]. Den ganzen Tag zu stehen ist aber auch keine Lösung. Am besten wechselst du zwischen Sitzen, Stehen und Gehen. Ein Stehschreibtisch ersetzt weder Bewegungspausen noch Krafttraining für den oberen Rücken.
+**Antwort (answer-first):** Ein Stehschreibtisch kann eine Möglichkeit sein, Sitzzeiten zu unterbrechen und öfter die Position zu wechseln. Den ganzen Tag zu stehen ist aber auch keine Lösung. Am besten wechselst du zwischen Sitzen, Stehen und Gehen. Ein Stehschreibtisch ersetzt weder Bewegungspausen noch Krafttraining für den oberen Rücken.
 
 ---
 
@@ -255,7 +256,7 @@ Tipp: Stell dir einen Wecker oder eine Kalendererinnerung. Gerade an vollen Tage
 **Antwort:** Nein, für die meisten Übungen brauchst du keine Geräte. Wand-Engel, Kinn zurückschieben und die Drehdehnung gehen mit einer Wand und einem Stuhl. Für Y-T-W und die Hüftbeuger-Dehnung ist eine Matte angenehm. Statt einer Rolle für die Brustwirbelsäule kannst du ein fest eingerolltes Handtuch verwenden.
 
 **F3 · Reicht Sport nach der Arbeit, wenn ich den ganzen Tag sitze?**
-**Antwort:** Sport nach der Arbeit ist wichtig, ersetzt aber keine Bewegungspausen. Die Bewegungsempfehlungen raten zu beidem: regelmäßiger Bewegung und Krafttraining und dazu, langes Sitzen möglichst oft zu unterbrechen [QUELLE: Österreichische Bewegungsempfehlungen]. Am besten kombinierst du beides: kurze Pausen im Büro und zwei bis drei Trainingseinheiten pro Woche.
+**Antwort:** Sport nach der Arbeit ist wichtig, ersetzt aber keine Bewegungspausen. Die Österreichischen Bewegungsempfehlungen raten zu beidem: muskelkräftigende Übungen an zwei oder mehr Tagen pro Woche und dazu, lang andauerndes Sitzen immer wieder durch Bewegung zu unterbrechen [Q1]. Am besten kombinierst du beides: kurze Pausen im Büro und zwei bis drei Trainingseinheiten pro Woche.
 
 ---
 
@@ -268,18 +269,31 @@ Tipp: Stell dir einen Wecker oder eine Kalendererinnerung. Gerade an vollen Tage
 Standard author box (see `ratgeber__uebungen-unterer-ruecken.md` S13). Image IMG-SH-01, `alt=""`.
 
 ## S14 · Quellen
-1. [QUELLE: Österreichische Bewegungsempfehlungen für Erwachsene, Abschnitt Sitzen/Sitzzeiten unterbrechen, gesundheit.gv.at, URL, abgerufen am]
-2. [QUELLE: Aussage „keine einzelne richtige Haltung; Positionswechsel wichtiger“: Review oder Fachposition (z. B. Physiotherapie-Fachgesellschaft / medizin-transparent.at), URL, abgerufen am]
-3. [QUELLE: gesundheit.gv.at – Rückenschmerzen (aktiv bleiben), URL, abgerufen am]
-4. [QUELLE: AUVA oder Arbeitsinspektion – Bildschirmarbeitsplatz richtig einrichten, URL, abgerufen am]
-5. [QUELLE (optional, Stehschreibtisch): Review zu Steh-Sitz-Arbeitsplätzen und Sitzzeit, URL, abgerufen am]
+1. Bewegungsempfehlungen für Erwachsene, Öffentliches Gesundheitsportal Österreichs (gesundheit.gv.at), https://www.gesundheit.gv.at/leben/bewegung/gesund-durch-sport/bewegungsempfehlungen-erwachsene, abgerufen am 30.11.2026 (Q1)
+2. Nackenschmerzen, gesundheit.gv.at, https://www.gesundheit.gv.at/krankheiten/koerper/schmerzen/nackenschmerzen.html, abgerufen am 30.11.2026 (Q2)
+3. Rückenschmerzen, gesundheit.gv.at, https://www.gesundheit.gv.at/krankheiten/koerper/schmerzen/rueckenschmerzen, abgerufen am 30.11.2026 (Q3)
+
+(Also `citation` in Article JSON-LD.)
 
 ## S15 · „Mehr zum Thema“
 - **Rückentraining in Wien** → RUE · **Übungen bei Nackenverspannung** → NA · **Übungen für den unteren Rücken** → UR
 
 ---
 
-## Notes for reviewers
+## Changelog v1→v2 (D38: legal wins on claims)
+- **Legal B-1 (blocking) resolved:** the one-sentence neck extract is deleted. Box D is inserted verbatim, in the same `.note` as box C, with one shared „nicht vollständig“ line (proposed Ad-16).
+- **Legal N-1..N-7:** S6 intro „bei manchen sofort“; „Was helfen kann, ist ein Mix“; Arbeitsplatz „können helfen … vorzubeugen“; last Pausen sentence now „lassen sich leichter … einbauen“ (unsourced comparative removed); S8 answer „Zu einer aufrechten Haltung können vor allem Übungen beitragen, die …“; Osteoporose cue at Übung 02; N-3 = SEO R4 wording.
+- **SEO R1:** „Eine einzige richtige Haltung gibt es nicht“ and „verspannt sich oft eher“ removed; fallback „Die eine perfekte Haltung … gibt es nicht. Wichtiger ist Abwechslung“ sourced to Q2 only for Sitzposition ändern.
+- **SEO R2:** „alle 30 bis 60 Minuten“ removed (Q1 gives no interval); now „immer wieder“ + Q1 wording. **R3–R6:** AUVA, Steh-Sitz-Review sources dropped; Arbeitsplatz/Rückenschmerzen sentences use Q3; Stehschreibtisch without tag; F3 uses Q1 wording; Quellen reduced to Q1–Q3. **R7:** plan table 8–10 × matches the overview.
+- Not changed: F1 (inline note I, legal-approved); title/H1 „Haltung verbessern“ (legal-approved, Ad-17), fallback title no longer needed.
+
+## Open [VERIFY] / PLACEHOLDER at v2
+1. `[PLACEHOLDER: TT. Monat JJJJ]` Veröffentlicht/dateModified (build).
+2. `[VERIFY: Gloria – Dosierungen]` Sätze × Wdh./Haltezeiten of all 6 exercises and the 10-minute plan (incl. Chin-Tuck hold 3–5 s vs. NA).
+3. `[VERIFY: IMG-HB-01 motif]` plus model/consent; EX-12..16, EX-07 photos exist? (build)
+4. Open source gap: no verified source for „Stehschreibtisch“ or „keine einzelne richtige Haltung“; both stay general statements, no effect claims.
+
+## Notes for reviewers (v1, kept for history)
 - **Order:** H1 → lead → Kurz gesagt → A → TOC → warning H2 + box C → understanding → C → RUE → exercise overview → „oberer Rücken“ H2 → F directly before exercise 1 → exercises 1–4 → „Hüfte und Brustwirbelsäule“ H2 → exercises 5–6 → inline CTA → plan → Stehschreibtisch → FAQ. A, C and F are all before the first exercise (legal §2.1).
 - **Box C** verbatim. I added one sentence for arm-radiating neck symptoms (from box D), because office readers often have neck issues. It repeats D's wording without weakening it. Legal: delete it if you want C alone, or replace it with full box D.
 - **Yellow claims:** no „verbessert die Haltung“ in body or answers. Body uses „kann/können zu einer aufrechteren Haltung beitragen“. The H1/Title keep „Haltung verbessern“ as the reader's goal phrase (SEO §1.1 legal note). Fallback title given above.

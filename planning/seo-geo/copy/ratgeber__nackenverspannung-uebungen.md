@@ -3,18 +3,19 @@
 | Field | Value |
 |---|---|
 | Slug | `ratgeber/nackenverspannung-uebungen` · Wave 2 · YMYL medium |
-| Version | v1 |
-| Status | draft |
-| Date | 2026-11-29 |
+| Version | v2 |
+| Status | merged (SEO R1 + legal R1, D38) |
+| Date | 2026-11-30 |
 | Primary keyword | nackenverspannung übungen |
 | Secondary | nacken schmerzen übungen, verspannter nacken übungen, nacken training, steifer nacken übungen, übungen schulter-nacken, übungen für den nacken, Halswirbelsäule (HWS) in body/alt only |
 | Template / spec | T6 · `specs/ratgeber-nackenverspannung-uebungen.md` |
 | Primary landing | RUE → CTA `/rueckenschmerzen-training-wien#termin` |
 
 **Open placeholders**
-- `[PLACEHOLDER: TT. Monat JJJJ]` dates (= schema)
-- `[QUELLE: …]` × 4
-- `[VERIFY: Gloria – Dosierungen]`
+- `[PLACEHOLDER: TT. Monat JJJJ]` dates (= schema; fill at build, dateModified = sitemap lastmod)
+- `[VERIFY: Gloria – Dosierungen]` (Sätze × Wdh., Haltezeiten; remove the line before build once confirmed)
+- `[VERIFY: Gloria – Übungen 02–05]` no verified source for Pull-Apart, Face Pull, Rudern, seitliche Dehnung (Q2 covers only Chin Tuck); kept as general examples under box F, no effect claims
+- Sources: all inline `[QUELLE]` resolved to Q1–Q3 (S14); the Cochrane/review source is dropped (never opened)
 
 ---
 
@@ -37,7 +38,7 @@
 - **Lead (≈ 50 words, entity anchor):** Von Gloria Jeschko, Sportwissenschafterin (MSc) und Personal Trainerin in Wien. Ein verspannter Nacken gehört für viele zum Bürojob dazu. Hier findest du 5 Übungen bei Nackenverspannung, die Nacken, Schultern und oberen Rücken kräftigen und mobilisieren, einen Pausenplan für den Arbeitstag und klare Hinweise, wann du ärztlich abklären solltest.
 
 ## S2 · „Kurz gesagt“
-Bei Nackenverspannungen kann eine Mischung aus Kräftigung für den oberen Rücken, sanfter Mobilisation und regelmäßigen Pausen helfen, Verspannungen vorzubeugen [QUELLE: Bewegung bei Nackenschmerzen, Review/gesundheit.gv.at]. Übungen wie Kinn zurückschieben, Band Pull-Apart und Rudern empfinden viele als angenehm. Übe mehrmals pro Woche, langsam und im schmerzfreien Bereich. Bei Warnzeichen geh zuerst zur Ärztin oder zum Arzt.
+Bei einfachen Nackenverspannungen wird regelmäßige Bewegung empfohlen: eine Mischung aus Ausdauer, Kräftigung und Dehnung [Q1]. Übungen wie Kinn zurückschieben, Band Pull-Apart und Rudern empfinden viele als angenehm. Übe mehrmals pro Woche, langsam und im schmerzfreien Bereich. Bei Warnzeichen geh zuerst zur Ärztin oder zum Arzt.
 
 ## S3 · Note A (verbatim)
 **Wichtig:** Ich bin Sportwissenschafterin und Trainerin, keine Ärztin und keine Physiotherapeutin. Mein Training ersetzt keine Diagnose und keine Behandlung. Bei akuten, starken oder unklaren Beschwerden lass dich bitte zuerst ärztlich abklären.
@@ -54,12 +55,14 @@ Bei Nackenverspannungen kann eine Mischung aus Kräftigung für den oberen Rück
 
 **H2:** Wann solltest du zuerst zum Arzt?
 
-Nicht jede Nackenverspannung ist harmlos. Bei diesen Zeichen geht die ärztliche Abklärung vor:
+Nicht jede Nackenverspannung ist harmlos. Bei diesen Zeichen geht die ärztliche Abklärung vor, bei manchen sofort:
 
 **`.note` box D (verbatim):**
 > **Sofort Notruf 144**, wenn zu Nackenschmerzen plötzlich stärkster Kopfschmerz, Sprach-, Seh- oder Schluckstörungen, Taubheit im Gesicht, Lähmungen oder starker Schwindel kommen.
 > **Rasch ärztlich abklären**, wenn die Beschwerden nach einem Unfall (z. B. Auffahrunfall) begonnen haben, in Arm oder Hand ausstrahlen, mit Kribbeln, Taubheit oder Kraftverlust einhergehen oder mit Fieber auftreten.
 > *Diese Liste ist nicht vollständig und ersetzt keine ärztliche Einschätzung.*
+
+Mehr Informationen: [Nackenschmerzen auf gesundheit.gv.at](https://www.gesundheit.gv.at/krankheiten/koerper/schmerzen/nackenschmerzen.html) [Q1]
 
 ---
 
@@ -67,20 +70,18 @@ Nicht jede Nackenverspannung ist harmlos. Bei diesen Zeichen geht die ärztliche
 
 **H2:** Was kann bei Nackenverspannungen helfen? (`#was-hilft`)
 
-**Antwort (answer-first):** Bei Nackenverspannungen kann regelmäßige Bewegung helfen: Kräftigung für Schultern und oberen Rücken, sanfte Mobilisation des Nackens und kurze Pausen vom Bildschirm [QUELLE: Review Bewegung bei Nackenschmerzen]. Viele empfinden auch Wärme oder einen Spaziergang als angenehm. Bei starken, ausstrahlenden oder anhaltenden Beschwerden lass dich bitte ärztlich abklären.
+**Antwort (answer-first):** Bei einfachen Nackenverspannungen wird in erster Linie regelmäßige Bewegung empfohlen [Q1]. Dazu passen Kräftigung für Schultern und oberen Rücken, sanfte Mobilisation des Nackens und Pausen vom Bildschirm. Viele empfinden auch Wärme als angenehm. Bei starken, ausstrahlenden oder anhaltenden Beschwerden lass dich bitte ärztlich abklären.
 
-Ein großer Teil der Nackenverspannungen hängt mit langem Sitzen in derselben Haltung zusammen [QUELLE: gesundheit.gv.at Nackenschmerzen]. Der Kopf wandert nach vorn, die Schultern ziehen hoch, der obere Rücken arbeitet wenig. Genau dort setzen die Übungen an: Sie kräftigen die Muskeln zwischen den Schulterblättern und bringen Bewegung in Nacken und Brustwirbelsäule.
+Häufige Ursachen sind Überlastung der Muskeln und Fehlhaltungen, etwa durch langes Sitzen und einen ständig nach vorn geneigten Kopf bei Bildschirmarbeit. Auch Stress spielt oft eine Rolle [Q1]. Die Übungen in diesem Artikel kräftigen die Muskeln zwischen den Schulterblättern und bringen Bewegung in Nacken und Brustwirbelsäule.
 - C link: „Training bei Nacken- und Rückenbeschwerden in Wien“ → `/rueckenschmerzen-training-wien`
 
 **H2:** Warum gehen meine Verspannungen nicht weg? (`#warum`)
 
-**Antwort (answer-first):** Nackenverspannungen kommen oft wieder, weil die Ursache im Alltag bleibt: langes Sitzen, wenig Bewegung, Stress und eine Muskulatur, die zwar müde, aber nicht kräftig ist. Massage oder Dehnen fühlen sich kurz gut an, ändern daran aber wenig. Regelmäßige Kräftigung und Bewegungspausen können helfen, Verspannungen vorzubeugen [QUELLE: Review].
+**Antwort (answer-first):** Nackenverspannungen kommen oft wieder, wenn sich im Alltag wenig ändert, zum Beispiel bei langem Sitzen, wenig Bewegung oder Stress [Q1]. Viele empfinden Massage oder Dehnen als wohltuend. Auf Dauer wird regelmäßige Bewegung empfohlen [Q1], und lange Sitzphasen immer wieder zu unterbrechen [Q3]. Halten die Beschwerden über Wochen an oder werden sie stärker, lass dich bitte ärztlich abklären.
 
 **H2:** Dehnen oder kräftigen: was bringt mehr? (`#dehnen-kraeftigen`)
 
-**Antwort (answer-first):** Bei wiederkehrenden Nackenverspannungen spricht viel dafür, Kräftigung und Dehnen zu kombinieren, statt nur zu dehnen [QUELLE: Review Kräftigung vs. Dehnen bei Nackenschmerzen]. Kräftigung macht Schultern und oberen Rücken belastbarer, Dehnen und Mobilisation fühlen sich für viele angenehm an. In den 5 Übungen unten ist beides drin: vier kräftigende und eine Dehnung.
-
-Note: „unten“ is a back-reference. Final wording: „In den 5 Übungen in diesem Artikel ist beides drin …“ (use this).
+**Antwort (answer-first):** Bei Nackenbeschwerden wird eine Mischung aus Ausdauersport, Kräftigung und Dehnung als besonders wirksam beschrieben [Q1]. Kräftigung macht Schultern und oberen Rücken belastbarer, Dehnen und Mobilisation fühlen sich für viele angenehm an. In den 5 Übungen in diesem Artikel ist beides drin: vier zum Kräftigen und Mobilisieren, eine Dehnung.
 
 ---
 
@@ -125,7 +126,7 @@ Diese 5 Übungen empfinden viele bei Nackenverspannung als angenehm. Sie kräfti
   3. Halte kurz, die Schulterblätter sind zusammen.
   4. Kontrolliert zurück.
 - **Häufige Fehler:** zu viel Gewicht, Oberkörper lehnt sich zurück.
-- **Leichter / schwerer:** zu Hause mit einem Band, das an der Tür befestigt ist / mehr Gewicht am Kabelzug.
+- **Leichter / schwerer:** zu Hause mit einem Band und einem Türanker: Die Tür ist geschlossen und geht von dir weg auf. Prüf das Band vorher auf Risse. / mehr Gewicht am Kabelzug.
 - **Images:** EX-09-A alt: Gloria Jeschko zeigt den Face Pull am Kabelzug: Startposition, Arme gestreckt · EX-09-B alt: Gloria Jeschko zeigt den Face Pull: Endposition, Seil vor dem Gesicht, Ellbogen hoch
 
 ### ÜBUNG 04 · Rudern mit Band sitzend
@@ -165,7 +166,7 @@ Diese 5 Übungen empfinden viele bei Nackenverspannung als angenehm. Sie kräfti
 ---
 
 ## S9 · Inline CTA
-- **Strong:** Nacken und Rücken gemeinsam angehen?
+- **Strong:** Nacken und Rücken gemeinsam kräftigen?
 - **Text:** Im Personal Training kombinieren wir Kräftigung, Technik und einen Plan für deinen Arbeitstag.
 - **Text link** (→ `/rueckenschmerzen-training-wien`): Rückentraining mit Gloria Jeschko
 
@@ -175,7 +176,7 @@ Diese 5 Übungen empfinden viele bei Nackenverspannung als angenehm. Sie kräfti
 
 **H2:** Wie oft solltest du die Nackenübungen machen?
 
-**Antwort (answer-first):** Die kräftigenden Nackenübungen machst du am besten zwei- bis dreimal pro Woche, die sanften wie Kinn zurückschieben oder die Nackendehnung gern täglich. Mindestens genauso wichtig sind kurze Bewegungspausen bei der Bildschirmarbeit, etwa alle 30–60 Minuten [QUELLE: Bewegungsempfehlungen Sitzen]. Steigere langsam und übe im schmerzfreien Bereich.
+**Antwort (answer-first):** Die kräftigenden Nackenübungen machst du am besten an zwei oder mehr Tagen pro Woche [Q3], die sanften wie Kinn zurückschieben oder die Nackendehnung gern täglich. Mindestens genauso wichtig ist es, langes Sitzen immer wieder durch Bewegung zu unterbrechen [Q3]. Steigere langsam und übe im schmerzfreien Bereich.
 
 **Table** · caption: Pausenplan für die Bildschirmarbeit
 
@@ -194,7 +195,7 @@ Mehr Übungen für Brustwirbelsäule und Schulterblätter findest du im Artikel 
 ## S11 · FAQ
 
 **F1 · Kann ich die Nackenübungen im Büro machen?**
-**Antwort:** Ja. Kinn zurückschieben, die seitliche Nackendehnung und Rudern mit Band auf dem Stuhl kannst du gut im Büro machen. Du brauchst dafür kaum Platz und höchstens ein Band. Plane sie als kurze Pause alle ein bis zwei Stunden ein. Übe langsam und im schmerzfreien Bereich, und hör auf, wenn Beschwerden stärker werden.
+**Antwort:** Ja. Kinn zurückschieben, die seitliche Nackendehnung und Rudern mit Band auf dem Stuhl kannst du gut im Büro machen. Du brauchst dafür kaum Platz und höchstens ein Band. Plane sie als kurze Pause zwischendurch ein. Übe langsam und im schmerzfreien Bereich, und hör auf, wenn Beschwerden stärker werden.
 
 **F2 · Ist es normal, dass der Nacken bei den Übungen zieht?**
 **Antwort:** Ein leichtes Ziehen bei der Nackendehnung oder ein Brennen in den Muskeln bei den Kräftigungsübungen ist normal. Stechende Schmerzen, Kribbeln, Taubheit oder Schmerzen, die in Arm oder Hand ausstrahlen, sind es nicht. Dann hör auf und lass dich bitte ärztlich abklären, bevor du weiterübst.
@@ -206,23 +207,38 @@ Not answered (product/mattress logic, legal §3.9). Left out on purpose. Listed 
 
 ## S12 · End CTA
 - **Strong:** Unsicher, welche Übungen für dich passen?
-- **Text:** Im kostenlosen Kennenlerngespräch (ca. 15 Minuten, telefonisch) schauen wir gemeinsam auf deinen Nacken und deinen Alltag.
+- **Text:** Im kostenlosen Kennenlerngespräch (ca. 15 Minuten, telefonisch) sprechen wir über deine Ziele und deinen Arbeitsalltag.
 - **Button** (`ratgeber-cta` → `/rueckenschmerzen-training-wien#termin`): Kennenlerngespräch buchen
 
 ## S13 · Author box
 Standard author box (see `ratgeber__uebungen-unterer-ruecken.md` S13).
 
 ## S14 · Quellen
-1. [QUELLE: gesundheit.gv.at – Nackenschmerzen, URL, abgerufen am]
-2. [QUELLE: systematisches Review: Bewegungstherapie/Kräftigung bei unspezifischen Nackenschmerzen (z. B. Cochrane), URL, abgerufen am]
-3. [QUELLE: Österreichische Bewegungsempfehlungen (2020), Abschnitt Sitzen, URL, abgerufen am]
+Checked 2026-11-30 (SEO review). Also set as `citation` in Article JSON-LD. Inline markers Q1–Q3 are replaced by numbered links at build.
+1. **Q1** [Öffentliches Gesundheitsportal Österreichs: Nackenschmerzen](https://www.gesundheit.gv.at/krankheiten/koerper/schmerzen/nackenschmerzen.html) (zuletzt aktualisiert 14.12.2021; abgerufen am 30.11.2026)
+2. **Q2** [gesundheit.gv.at: Nackenschmerzen, Hilfreiche Übungen](https://www.gesundheit.gv.at/krankheiten/koerper/schmerzen/nackenschmerzen-uebungen.html) (zuletzt aktualisiert 12.08.2026; abgerufen am 30.11.2026). Supports only Kinn zurückschieben (Langziehen der HWS) and „mehrmals täglich“ for sanfte Übungen; cite at Übung 01 / S10 „gern täglich“.
+3. **Q3** [gesundheit.gv.at: Bewegungsempfehlungen für Erwachsene](https://www.gesundheit.gv.at/leben/bewegung/gesund-durch-sport/bewegungsempfehlungen-erwachsene) (zuletzt aktualisiert 08.06.2026; abgerufen am 30.11.2026)
 
 ## S15 · „Mehr zum Thema“
 - **Rückentraining in Wien** → RUE · **Haltung verbessern im Bürojob** → HB · **Übungen für den unteren Rücken** → UR
 
 ---
 
-## Notes for reviewers
+## Changelog v1→v2 (D38: legal wins on claims)
+- **Legal B-1 (blocking) resolved:** `#warum` answer rewritten. No lay diagnosis of why complaints persist, no „Massage/Dehnen ändern wenig“ (Ad-7, unsourced, disparaging); Massage/Dehnen „als wohltuend“; sourced [Q1][Q3]; referral sentence added. Legal text kept over SEO R3 (SEO R3 lacked the referral).
+- **Legal N-1..N-7:** softened causal wording in S7; „bei manchen sofort“ in S6 intro; source line under box D; Face Pull door-anchor safety text; one interval wording in S10/F1; end CTA no longer „auf deinen Nacken schauen“; inline CTA „kräftigen“.
+- **SEO R1–R6:** all inline `[QUELLE]` replaced by Q1–Q3 (verified gesundheit.gv.at pages); „Wärme“ phrased as „viele empfinden … als angenehm“ (Q1 says „kann hilfreich sein“; the softer form kept); 30–60-min interval dropped (Q3 gives none); „zwei- bis dreimal“ now „an zwei oder mehr Tagen“ [Q3]; Cochrane/review source removed; „unten“ back-reference removed.
+- Claims without a verified source were removed: „Muskulatur müde, aber nicht kräftig“, „Massage … ändern wenig“, „großer Teil … hängt mit langem Sitzen zusammen“, „spricht viel dafür … statt nur zu dehnen“.
+- Not changed: SEO R7 build items (dates, remove the Dosierungen VERIFY line) stay open for the build.
+
+## Open [VERIFY] / PLACEHOLDER at v2
+1. `[PLACEHOLDER: TT. Monat JJJJ]` publish/update dates (build).
+2. `[VERIFY: Gloria – Dosierungen]` Sätze × Wdh./Haltezeiten of all 5 exercises.
+3. `[VERIFY: Gloria – Übungen 02–05]` no verified source for Pull-Apart, Face Pull, Rudern, seitliche Dehnung; kept as general examples, no effect claims.
+4. `[VERIFY: Gloria – Pausenplan]` the Pausenplan table (S10) is our own suggestion, no source; keep neutral wording or confirm.
+5. IMG-NA-01 / EX-07..11 photos exist? (build)
+
+## Notes for reviewers (v1, kept for history)
 - **Box D** sits in its own H2 in the upper half, before the first exercise and before the RUE link ✓. Note A and box F are present.
 - **„löst“/„lösen“ appears nowhere.** Effects are phrased as „viele empfinden als angenehm“ / „kann helfen vorzubeugen“. No „Einrenken“, „HWS-Syndrom“, headache or „Faszien“ claims.
 - **„Kräftigung statt nur Dehnen“** is presented as an approach with [QUELLE], not as superiority over physio.
