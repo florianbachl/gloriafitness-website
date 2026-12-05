@@ -1,0 +1,52 @@
+# SEO review: ratgeber/osteoporose-uebungen · Round 1 · 2026-11-30
+Deck: `copy/ratgeber__osteoporose-uebungen.md` v1 (draft, 2026-11-29) · Reviewer: SEO/GEO · Basis: `guidelines-seo-geo.md` §1.1, §1.2, §2, §6, `decisions.md` (D13/D15/D16 checked), legal veto stays with the legal review
+
+**Verdict: Revise (minor)** · **Score: 24/30** · Blocking: **0** · Must-fix: **6** (R1–R6) · Should: 4 (R7–R10). Gates failed: **G8** (11 inline `[QUELLE]`: the DVO guideline could not be read, the ROS source is misdated and misquoted, one falls→fracture sentence has no source) and **G10** (date placeholders, build item). After R1–R6 the deck is approved. I propose no stronger health claims; every replacement is equal or softer.
+
+Good: box C H2 in the upper part, A+B+H after „Kurz gesagt“, F directly before exercise 1, every exercise has a „mit Halt“ variant, RED questions (Symptome, „Was tun im Rücken“, Calcium/Vitamin D) are absent (D15 ✓), no „Rehabilitation/Trainingstherapie“ (D13 ✓), no step-by-step content for BSV (D16 n/a). „heilen“ appears only in the „kann nicht“ column (accepted).
+
+## (a) Gates
+| Gate | Result | Note |
+|---|---|---|
+| G1 Meta | ✓ | Title 60, meta 155, primary „Übungen bei Osteoporose“ at the front |
+| G2 H1 | ✓ | 64 chars (template 60, SEO §1.1 accepts); fallback in deck stays |
+| G3 Ownership | ✓ | see (c) |
+| G4/G5 | ✓ | facts fine; [VERIFY] lines to be removed at build |
+| G6 Answer-first | ✓ | 40–60 words everywhere |
+| G7 | ✓ | A, B, C, F, H, E present and ordered; legal decides |
+| G8 Sources | ✗ → ✓ after R1–R6 | ≥ 3 verified sources remain (Q1–Q4) |
+| G9 Links | ✓ | WOS after box C, 50P sibling, end CTA → WOS#termin |
+| G10 | ✗ until build | dates; `dateModified` = sitemap lastmod |
+| G11/G12 | ✓ | |
+
+Scores S1–S10: 3 · 3 · 3 · 2 · 3 · 3 · 3 · 2 · 2 · 2 = **24** (S4 2: open Praxissatz; S8 2; S9 2: long Title; S10 2: placeholders).
+
+## (b) Change requests
+| # | Sev. | Location | Current | Replace with |
+|---|---|---|---|---|
+| R1 | **must** | S2 + `#was-hilft` answer | „… Muskelkraft und Knochendichte zu erhalten und das Sturzrisiko zu senken, ergänzend zur ärztlichen Behandlung [QUELLE: DVO-Leitlinie Osteoporose]“ | „… kann Kraft- und Gleichgewichtstraining helfen, Knochen zu fordern und das Sturzrisiko zu senken, ergänzend zur ärztlichen Behandlung [Q1, Q2].“ (Q2: „resistance and impact exercise to maximise bone strength“, „strength and balance … to reduce falls“; Q1: „Gezielte körperliche Aktivität … senkt das Sturzrisiko“.) DVO is not cited (see Quellen). |
+| R2 | **must** | `#was-hilft` paragraph 2 | „Wenn Muskeln an ihnen ziehen und das Körpergewicht auf ihnen lastet, bekommen sie einen Reiz [QUELLE: gesundheit.gv.at]“ · „Kräftige Beine … [WHO 2020]“ · „… weil ein Sturz eher zu einem Knochenbruch führen kann [QUELLE]“ | „Knochen reagieren auf Belastung: Bestimmte Aktivitäten, bei denen die Muskeln gefordert werden, können die knochenaufbauenden Zellen aktivieren [Q1]. Genauso wichtig ist die Muskelkraft selbst: Kräftige Beine helfen, stabil zu stehen und zu gehen [Q4], und gezieltes Gleichgewichtstraining hilft, Stürze zu vermeiden [Q1].“ **Delete** the „Sturz … Knochenbruch“ sentence: no opened source says it. |
+| R3 | **must** | S2 + `#meiden` answer + bullets | „Vorsicht bei … starkem Verdrehen … [QUELLE: Royal Osteoporosis Society …]“ · „Dazu gehören Sit-ups und Crunches“ | Q2 says the opposite on twisting: „Rotation (twisting) movements should be safe if performed smoothly and comfortably“. Answer: „Bei Osteoporose raten Fachleute zur Vorsicht bei Haltungen mit stark nach vorn gebeugter Wirbelsäule, besonders unter Last [Q2]. Dazu gehören Sit-ups. Drehbewegungen sollten ruhig und kontrolliert sein. Welche Bewegungen für dich passen, hängt von Befund und Sturzrisiko ab und wird mit deiner Ärztin oder deinem Arzt geklärt.“ S2: „Vorsicht gilt bei Vorbeugen unter Last und bei Sit-ups.“ Bullet „Drehen mit den Füßen“ → „Dreh dich ruhig und kontrolliert; bei Umdrehen im Alltag mit den Füßen mitgehen.“ (drop the source tag from it). Remove „Crunches“ (not named in Q2). |
+| R4 | **must** | `#uebungen` answer | „… Aufstehen vom Stuhl, Wandliegestütz, Rudern mit Band, Einbeinstand und Fersenheben, jeweils mit Halt [QUELLE: ROS …]“ | „Bei Osteoporose werden Übungen für Kraft, Gleichgewicht und eine aufrechte Haltung empfohlen [Q2]. Beispiele, die sich gut dosieren und zu Hause üben lassen: Aufstehen vom Stuhl, Wandliegestütz, Rudern mit Band, Einbeinstand und Fersenheben, jeweils mit Halt. Ob sie für dich passen …“ (Q2 recommends the principles, not these five exercises. Q2 also recommends „spinal extension exercise to improve posture“, which the Rudern supports.) |
+| R5 | **must** | `#stuerze` answer, F1, F2, S10 table sentence | `[QUELLE: WHO 2020]` · `[QUELLE: gesundheit.gv.at – Sturzprävention]` · `[QUELLE: … Osteoporose-Vorbeugung]` | Stürze: „… kann dazu beitragen, das Sturzrisiko zu senken [Q2, Q3]. Für ältere Erwachsene empfiehlt die WHO vielseitige Bewegung mit Schwerpunkt auf Gleichgewicht und Kraft an mindestens drei Tagen pro Woche [Q3]. Im Alltag helfen außerdem gutes Licht, feste Schuhe und ein Zuhause ohne Stolperfallen.“ (drop the tag on the household sentence: the Sturzprävention page was not opened; it stays as general advice.) F2: „… kann dazu beitragen, Muskeln und Knochen zu erhalten [Q1].“ Table/F1 „mindestens zwei Tage“ → [Q5]. Align: S10 says „zwei bis drei Einheiten“, Stürze says WHO „drei Tage“ → add in S10: „Gleichgewichtsübungen gern öfter“ (already there ✓). |
+| R6 | **must** | S14 Quellen | 6 empty entries, ROS „(2019)“, DVO | Use Q1–Q5 below. Fix ROS: **Brooke-Wavell K et al., Br J Sports Med 2022;56(15):837–846**, not 2019. Drop DVO or list it only as „weiterführend“ without a claim attached. Set as `citation` in Article JSON-LD. |
+| R7 | should | S7 „kann/kann nicht“ table | mirrors WOS table | WOS has its own „kann nicht“ sentences. Keep, but cut row 3 („zu einer aufrechteren Haltung beitragen“, unsourced) or source it with Q2 (extension exercise → posture). |
+| R8 | should | S8 + S10 | `[VERIFY: Gloria – Praxissatz]`, `[VERIFY: Gloria – Dosierungen]`, `[VERIFY: IMG-OS-01]` | Must not reach `public/`; delete the Praxissatz if not confirmed. |
+| R9 | should | S10 table | „Umfang“ | Dosing stays Gloria-confirmed; „Fang mit einem Satz an“ is good, keep. |
+| R10 | should | og:title / H1 | 64 chars | OK; if the template truncates, use „Übungen bei Osteoporose: worauf du achten solltest“. |
+
+## (c) Cannibalization
+- **WOS** owns „Sicher bei Osteoporose? / Welches Krafttraining bei Osteoporose?“ and Hormone: not asked here ✓. WOS H2 „Übungen, mit denen wir oft arbeiten“ has no „bei Osteoporose“ → no H2 clash; WOS links here with anchor „Übungen bei Osteoporose“ ✓. WOS S4 already carries the ROS „vorsichtig sind wir“ paragraph: this deck must carry the same corrected wording (R3) so the two do not contradict each other.
+- **50P** owns „Übungen ohne Geräte für Senior:innen“, „wie oft ab 50“: OS keeps „senioren“ only as a secondary; one sibling link ✓. **KF**: footer link only ✓. **RUE**: box C overlap is legal-mandated, accept.
+- D13: no hits. D15: only note H, no diet bridge ✓. D16: not applicable.
+
+## Quellen (opened and checked 2026-11-30)
+| # | Placeholder | Source | URL | What it says | Supports? |
+|---|---|---|---|---|---|
+| Q1 | gesundheit.gv.at Osteoporose / Bewegung / Vorbeugung | Gesundheitsportal Österreich: „Osteoporose: Vorbeugung & Behandlung“, last updated 4.7.2022 | https://www.gesundheit.gv.at/krankheiten/koerper/osteoporose/therapie | „Bestimmte körperliche Aktivitäten aktivieren die knochenaufbauenden Zellen“ · „Gezieltes Training der Koordination bzw. des Gleichgewichts … hilft Stürze zu vermeiden“ · „Gezielte körperliche Aktivität steigert die Knochenstabilität und senkt das Sturzrisiko“ · „Bewegung ist auch mit einem Risiko für Stürze und Verletzungen verbunden“ | ✓ R1, R2, R5. ✗ falls→fracture; the overview page `/krankheiten/koerper/osteoporose.html` only says exercise is preventive and has no date |
+| Q2 | ROS „Strong, Steady and Straight“ | Brooke-Wavell K et al., UK consensus statement on physical activity and exercise for osteoporosis, Br J Sports Med 2022;56(15):837–846, funded by the Royal Osteoporosis Society (Europe PMC full text of PMC9304091; bjsm.bmj.com and ROS site returned 403/404) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9304091 | „resistance and impact exercise to maximise bone strength; activities to improve strength and balance to reduce falls; spinal extension exercise to improve posture“ · „avoiding postures involving a high degree of spinal flexion“ · reports of vertebral fractures with „loaded flexion exercises, including sit-ups“ · „Rotation (twisting) movements should be safe if performed smoothly“ · „hip hinge“ as safe bending · vertebral/multiple fractures: impact only up to brisk walking · „little evidence … significant harm“ | ✓ R1, R3, R4, „Heben aus der Hüfte“. ✗ „Verdrehen meiden“, „Crunches“, the five named exercises |
+| Q3 | WHO 2020 | Bull FC et al., Br J Sports Med 2020;54:1451 (Europe PMC XML of PMC7719906; WHO page opened, 25.11.2020) | https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/ | older adults: „varied multicomponent physical activity that emphasises functional balance and strength training … on 3 or more days a week … to prevent falls“ | ✓ R5 |
+| Q4 | Beine/Aufstehen | Gesundheitsportal Österreich: „Bewegung im Alter“, last updated 15.9.2025 | https://www.gesundheit.gv.at/leben/altern/bewegung-senioren | „das Krafttraining der Beine etwa wichtig, um stabil stehen und gehen“ · „Gleichgewichtsübungen sind wichtig und können ganz leicht in den Alltag eingebaut werden“ · „Gezieltes Krafttraining kann der Entstehung einer Osteoporose … vorbeugen“ | ✓ R2, F2 backup |
+| Q5 | Österreichische Bewegungsempfehlungen | Gesundheitsportal Österreich: „Bewegungsempfehlungen für Erwachsene“, 8.6.2026 | https://www.gesundheit.gv.at/leben/bewegung/gesund-durch-sport/bewegungsempfehlungen-erwachsene | „Erwachsene sollten an 2 oder mehr Tagen der Woche muskelkräftigende Übungen durchführen“; applies to 18–65 (65+ page not opened by me; see 50plus review Q1b) | ✓ F1, S10 |
+| – | DVO-Leitlinie | AWMF 183-002 / 183-001 | – | Not opened (PDF unreadable, same as WOS review Q9) | **Unverified: do not cite** |
+| – | gesundheit.gv.at „Sturzprävention“ | Not opened (page URL unknown) | – | – | **Unverified: tag removed in R5** |

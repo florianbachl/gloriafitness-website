@@ -1,0 +1,38 @@
+{
+  "gloria-portrait.jpg": {
+    "width": 1050,
+    "height": 1400,
+    "widths": [
+      480,
+      800,
+      1050
+    ]
+  },
+  "gloria-trainerin.jpg": {
+    "width": 1120,
+    "height": 1400,
+    "widths": [
+      480,
+      800,
+      1120
+    ]
+  },
+  "studio-eingang.jpg": {
+    "width": 1050,
+    "height": 1400,
+    "widths": [
+      480,
+      800,
+      1050
+    ]
+  },
+  "studio-trainingsbereich.jpg": {
+    "width": 1050,
+    "height": 1400,
+    "widths": [
+      480,
+      800,
+      1050
+    ]
+  }
+}

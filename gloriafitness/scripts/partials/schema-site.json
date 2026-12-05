@@ -1,0 +1,215 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HealthClub",
+      "@id": "https://gloriafitness.at/#business",
+      "name": "Gloria Fitness",
+      "description": "Personal Training und Krafttraining mit Gloria Jeschko, Sportwissenschafterin (MSc), im Trainer's Gym in der Margaretenstraße 87, 1050 Wien. Schwerpunkte: Training bei Rückenbeschwerden, Krafttraining für Frauen, Krafttraining in den Wechseljahren und bei Osteoporose, Krafttraining ab 50 und Einstieg ohne Vorerfahrung. Training nach Terminvereinbarung. Personal Training, keine Physiotherapie, Trainingstherapie oder medizinische Behandlung.",
+      "url": "https://gloriafitness.at/",
+      "logo": "https://gloriafitness.at/img/logo-square.png",
+      "image": [
+        "https://gloriafitness.at/img/gloria-trainerin.jpg",
+        "https://gloriafitness.at/img/studio-trainingsbereich.jpg"
+      ],
+      "telephone": "+43 680 2188909",
+      "email": "getfit@gloriafitness.at",
+      "priceRange": "85–95 € pro 60 Minuten",
+      "currenciesAccepted": "EUR",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Margaretenstraße 87",
+        "postalCode": "1050",
+        "addressLocality": "Wien",
+        "addressRegion": "Wien",
+        "addressCountry": "AT"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.19035,
+        "longitude": 16.35729
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Trainer%27s+Gym+Margaretenstra%C3%9Fe+87+1050+Wien",
+      "containedInPlace": {
+        "@id": "https://gloriafitness.at/#trainersgym"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Wien",
+          "sameAs": "https://de.wikipedia.org/wiki/Wien"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Margareten"
+        },
+        {
+          "@type": "City",
+          "name": "Vösendorf",
+          "sameAs": "https://de.wikipedia.org/wiki/V%C3%B6sendorf"
+        },
+        {
+          "@type": "Place",
+          "name": "FITINN, Westfield Shopping City Süd (Level 1)",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Vösendorf",
+            "postalCode": "2334",
+            "addressCountry": "AT"
+          }
+        }
+      ],
+      "founder": {
+        "@id": "https://gloriafitness.at/#gloria"
+      },
+      "employee": {
+        "@id": "https://gloriafitness.at/#gloria"
+      },
+      "knowsAbout": [
+        "Personal Training",
+        "Krafttraining",
+        "Krafttraining bei Rückenbeschwerden",
+        "Krafttraining für Frauen",
+        "Krafttraining in den Wechseljahren",
+        "Krafttraining ab 50"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Personal Training",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "1:1 Einzeltermin Personal Training (60 Minuten)",
+            "price": "95",
+            "priceCurrency": "EUR",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Personal Training Einzeltermin",
+              "serviceType": "Personal Training",
+              "provider": {
+                "@id": "https://gloriafitness.at/#business"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "1:1 10er-Block Personal Training (10 × 60 Minuten)",
+            "price": "850",
+            "priceCurrency": "EUR",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Personal Training 10er-Block",
+              "serviceType": "Personal Training",
+              "provider": {
+                "@id": "https://gloriafitness.at/#business"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Kostenloses Kennenlerngespräch (ca. 15 Minuten, telefonisch)",
+            "price": "0",
+            "priceCurrency": "EUR",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Kostenloses Kennenlerngespräch"
+            }
+          }
+        ],
+        "@id": "https://gloriafitness.at/#angebote"
+      }
+    },
+    {
+      "@type": "ExerciseGym",
+      "@id": "https://gloriafitness.at/#trainersgym",
+      "name": "Trainer's Gym",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Margaretenstraße 87",
+        "postalCode": "1050",
+        "addressLocality": "Wien",
+        "addressRegion": "Wien",
+        "addressCountry": "AT"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.19035,
+        "longitude": 16.35729
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Trainer%27s+Gym+Margaretenstra%C3%9Fe+87+1050+Wien",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "06:00",
+          "closes": "22:00"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://gloriafitness.at/#gloria",
+      "name": "Gloria Jeschko",
+      "givenName": "Gloria",
+      "familyName": "Jeschko",
+      "jobTitle": "Sportwissenschafterin und Personal Trainerin",
+      "description": "Sportwissenschafterin (MSc, Universität Wien) mit den Studienschwerpunkten Gesundheitsförderung und Prävention. Dipl. Fitness- und Personaltrainerin (PFA, 2017), selbstständig seit 2019.",
+      "url": "https://gloriafitness.at/#ueber-mich",
+      "image": "https://gloriafitness.at/img/gloria-portrait.jpg",
+      "worksFor": {
+        "@id": "https://gloriafitness.at/#business"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Universität Wien"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "educationalLevel": "Master",
+          "name": "Master of Science (MSc) Sportwissenschaft",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universität Wien"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "certificate",
+          "name": "Dipl. Fitness- und Personaltrainerin (PFA)",
+          "dateCreated": "2017"
+        }
+      ],
+      "knowsAbout": [
+        "Personal Training",
+        "Krafttraining",
+        "Krafttraining für Frauen",
+        "Krafttraining bei Rückenbeschwerden",
+        "Krafttraining in den Wechseljahren",
+        "Krafttraining ab 50",
+        "Gesundheitsförderung",
+        "Prävention",
+        "Sportwissenschaft"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://gloriafitness.at/#website",
+      "url": "https://gloriafitness.at/",
+      "name": "Gloria Fitness",
+      "inLanguage": "de-AT",
+      "publisher": {
+        "@id": "https://gloriafitness.at/#business"
+      }
+    }
+  ]
+}

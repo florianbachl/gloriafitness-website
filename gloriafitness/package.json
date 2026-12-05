@@ -1,0 +1,14 @@
+{
+  "name": "gloriafitness-site",
+  "private": true,
+  "description": "Build- und QA-Skripte für gloriafitness.at (nicht deployt, nur public/ wird ausgeliefert).",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check && node scripts/check.mjs",
+    "images": "node scripts/images.mjs",
+    "dev": "npx serve -l 56093 public"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}
